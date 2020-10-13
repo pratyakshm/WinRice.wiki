@@ -147,4 +147,4 @@ and everyone else who was directly or indirectly involved in this project.
 
 &nbsp;
 
-[Back to top](#-Wiki)
+[Back to top](https://github.com/PratyakshM/CleanWin/wiki/%F0%9F%97%8E-Wiki)
