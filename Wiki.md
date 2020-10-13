@@ -15,10 +15,9 @@ CleanWin project aims to detox and tweak Windows 10, its recommended to run this
 &nbsp;
 
 ## 🚀 How To Run
-1. Download **Start.bat** and **Win10.ps1** from the latest [release](https://github.com/PratyakshM/Win10-Script/releases).
-2. Move both the files you downloaded to C: drive.
-3. Double-click on Start.bat.
-4. Sit back and wait until the script prompts you to restart your PC.
+1. Download **CleanWin.zip** from the latest [release](https://github.com/PratyakshM/Win10-Script/releases).
+2. Extract contents of the ZIP file into C: drive
+3. Launch Start.bat to begin execution.
 
 &nbsp;
 
