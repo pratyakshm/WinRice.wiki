@@ -1,22 +1,20 @@
-
-
 ## Contents
- - [Description](#description)
- - [How To Run](#how-to-run)
- - [List Of Tasks](#list-of-tasks)  
- - [Compatibility](#compatibility)
- - [Frequently Asked Questions](#faq)
- - [Discussion](#discussion)
- - [Contributors List](#contributors-list)
+ - [Description](#-description)
+ - [How To Run](#-how-to-run)
+ - [List Of Tasks](#-list-of-tasks)  
+ - [Compatibility](#%EF%B8%8F-compatibility)
+ - [Frequently Asked Questions](#-faq-frequently-answered-questions)
+ - [Discussion](#-discussion)
+ - [Contributors List](#-contributors-list)
  
 &nbsp;
 
-## Description
+## ✨ Description
 CleanWin project aims to detox and tweak Windows 10, its recommended to run this after a fresh installation or upgrade of Windows.
 
 &nbsp;
 
-## How To Run
+## 🚀 How To Run
 1. Download **Start.bat** and **Win10.ps1** from the latest [release](https://github.com/PratyakshM/Win10-Script/releases).
 2. Move both the files you downloaded to C: drive.
 3. Double-click on Start.bat.
@@ -24,7 +22,7 @@ CleanWin project aims to detox and tweak Windows 10, its recommended to run this
 
 &nbsp;
 
-## List of tasks:
+## 📝 List of tasks:
 This section contains the list of tasks that are performed by this script. They're grouped in the following categories:
 <details>
 <summary>Apps</summary>
@@ -103,13 +101,13 @@ Disable Server Message Block
 
 &nbsp;
 
-## Compatibility
+## ⚠️ Compatibility
 CleanWin is compatible with the Windows 10 October 2020 update (builds 19042.508 and up).   
 It is also backwards compatible with older versions like 2004, 1909, 1903 and stuff but might throw some errors here and there, this is primarily because its always being updated to support the latest Windows RTM builds, and the newest code cannot run on older versions and probably will throw errors during the execution.
 
 &nbsp;
 
-## FAQ (Frequently Answered Questions)
+## ❔ FAQ (Frequently Asked Questions)
 
 **Q:** Can I use CleanWin safely?  
 **A:** No, you have to understand what the functions do and what will be the implications for you if you run them. **If you're not sure what the script does, do not attempt to run it!**
@@ -125,13 +123,13 @@ It is also backwards compatible with older versions like 2004, 1909, 1903 and st
 
 &nbsp;
 
-## Discussion
+## 💬 Discussion
 Below are the links to my Telegram group & channel so you can receive updates on my work and discuss about CleanWin and technology in general!  
 [Channel](https://t.me/PratyakshProjects) | [Group](https://t.me/pratt_community)
 
 &nbsp;
 
-## Contributors List
+## 🧑🏽‍🤝‍🧑🏽 Contributors List
 Special thanks to:  
  [Chris Titus](https://github.com/ChrisTitusTech)   
  [Davesh](https://t.me/Mr_Agarwal)  
@@ -148,3 +146,5 @@ Special thanks to:
 and everyone else who was directly or indirectly involved in this project.
 
 &nbsp;
+
+[Back to top](#-Wiki)
