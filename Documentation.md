@@ -5,7 +5,6 @@
  - [Compatibility](#%EF%B8%8F-compatibility)
  - [Frequently Asked Questions](#-faq-frequently-asked-questions)
  - [Discussion](#-discussion)
- - [Contributors List](#-contributors-list)
  
 &nbsp;
 
@@ -125,24 +124,6 @@ It is also backwards compatible with older versions like 2004, 1909, 1903 and st
 ## 💬 Discussion
 Below are the links to my Telegram group & channel so you can receive updates on my work and discuss about CleanWin and technology in general!  
 [Channel](https://t.me/PratyakshProjects) | [Group](https://t.me/pratt_community)
-
-&nbsp;
-
-## 🧑🏽‍🤝‍🧑🏽 Contributors List
-Special thanks to:  
- [Chris Titus](https://github.com/ChrisTitusTech)   
- [Davesh](https://t.me/Mr_Agarwal)  
- [Disassembler](https://github.com/Disassembler0)  
- [Jish](https://github.com/uncannyjish)  
- [Keshav](https://t.me/KeshavJ0shi)  
- [Microsoft (MSFT)](https://microsoft.com)  
- [Microsoft Community](https://community.microsoft.com)  
- [Pulkit](https://t.me/Pulkit077)   
- [Rudra](https://t.me/royal_turd)   
- [Sycnex](https://t.me/Sycnex)  
- [Vancel](https://t.me/bancelhub)  
- [Windows Central](https://windowscentral.com)  
-and everyone else who was directly or indirectly involved in this project.
 
 &nbsp;
 
