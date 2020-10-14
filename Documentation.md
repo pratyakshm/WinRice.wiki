@@ -1,6 +1,6 @@
 ## Contents
  - [Description](#-description)
- - [How To Run](#-how-to-run)
+ - [How to Run](#-how-to-run)
  - [List of Tasks](#-list-of-tasks)  
  - [Compatibility](#%EF%B8%8F-compatibility)
  - [Frequently Asked Questions](#-faq-frequently-asked-questions)
