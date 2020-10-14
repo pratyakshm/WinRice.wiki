@@ -20,7 +20,7 @@ CleanWin project aims to detox and tweak Windows 10, its recommended to run this
 
 &nbsp;
 
-## 📝 List of tasks:
+## 📝 List of tasks
 This section contains the list of tasks that are performed by this script. They're grouped in the following categories:
 <details>
 <summary>Apps</summary>
