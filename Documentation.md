@@ -1,7 +1,7 @@
 ## Contents
  - [Description](#-description)
  - [How To Run](#-how-to-run)
- - [List Of Tasks](#-list-of-tasks)  
+ - [List of Tasks](#-list-of-tasks)  
  - [Compatibility](#%EF%B8%8F-compatibility)
  - [Frequently Asked Questions](#-faq-frequently-asked-questions)
  - [Discussion](#-discussion)
