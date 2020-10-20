@@ -100,8 +100,7 @@ Disable Server Message Block
 &nbsp;
 
 ## ⚠️ Compatibility
-CleanWin is compatible with the Windows 10 October 2020 update (builds 19042.508 and up).   
-It is also backwards compatible with older versions like 2004, 1909, 1903 and stuff but might throw some errors here and there, this is primarily because its always being updated to support the latest Windows RTM builds, and the newest code cannot run on older versions and probably will throw errors during the execution.
+CleanWin is compatible with the Windows 10 October 2020 update.
 
 &nbsp;
 
