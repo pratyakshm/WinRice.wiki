@@ -6,7 +6,7 @@ Special thanks to:
  [Keshav](https://t.me/KeshavJ0shi)  
  [Microsoft](https://microsoft.com)  
  [Pulkit](https://t.me/Pulkit077)   
- [Rudra](https://t.me/royal_turd)   
+ [Royal Turd](https://t.me/royal_turd)   
  [Stack Overflow](https://stackoverflow.com)     
  [Sycnex](https://t.me/Sycnex)      
  [YaAlex](https://github.com/yaalex3)    
