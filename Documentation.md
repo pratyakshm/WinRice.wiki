@@ -130,7 +130,7 @@ CleanWin is compatible with the Windows 10 October 2020 update.
 
 ## 💬 Discussion
 Below are the links to my Telegram group & channel so you can receive updates on my work and discuss about CleanWin and technology in general!  
-[Channel](https://t.me/PratyakshProjects) | [Group](https://t.me/pratt_community)
+[Channel](https://t.me/PratyakshProjects) | [Group](https://t.me/PratyakshChat)
 
 &nbsp;
 
