@@ -8,7 +8,7 @@ Special thanks to:
  [Pulkit](https://t.me/Pulkit077)   
  [Royal Turd](https://t.me/royal_turd)   
  [Stack Overflow](https://stackoverflow.com)     
- [Sycnex](https://t.me/Sycnex)      
+ [Sycnex](https://github.com/Sycnex)      
  [YaAlex](https://github.com/yaalex3)    
  [Windows Central](https://windowscentral.com)  
 and everyone else who was directly or indirectly involved in this project.
