@@ -109,6 +109,7 @@ List of apps removed by default:
 
 ## ⚠️ Compatibility
 CleanWin is compatible with the Windows 10 October 2020 update.
+If you are on an older build, it can still run but might throw errors for code that is not compatible with older versions.
 
 &nbsp;
 
