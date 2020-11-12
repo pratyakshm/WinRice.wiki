@@ -6,4 +6,4 @@
 - Stop data collection - optional
 ***
 
- These are my own plans. You got some ideas too? Message [here](https://t.me/PratyakshChat) or create a pull request. Thanks!
+ These are my own to-do(s). You got some ideas too? Message [here](https://t.me/PratyakshChat) or create a pull request. Thanks!
