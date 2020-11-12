@@ -1,7 +1,7 @@
 ## Contents
  - [Description](#-description)
- - [How to Run](#-how-to-run)
- - [List of Tasks](#-list-of-tasks)  
+ - [How to run](#-how-to-run)
+ - [List of tasks](#-list-of-tasks)  
  - [Compatibility](#%EF%B8%8F-compatibility)
  - [Frequently Asked Questions](#-faq-frequently-asked-questions)
  - [Discussion](#-discussion)
@@ -13,10 +13,9 @@ CleanWin project aims to detox and tweak Windows 10, its recommended to run this
 
 &nbsp;
 
-## 🚀 How To Run
-1. Download **CleanWin.zip** from the latest [release](https://github.com/PratyakshM/Win10-Script/releases).
-2. Extract contents of the ZIP file into C: drive
-3. Launch Start.bat to begin execution.
+## 🚀 How to run
+1. Download your desired executable (.exe) file from the latest [GitHub Release](https://github.com/pratyakshm/CleanWin/releases/tag/0.7.1).
+2. Launch the executable and give it administrator privileges when asked.
 
 &nbsp;
 
@@ -56,16 +55,14 @@ List of apps removed by default:
   <br>Your Phone
   <br><br>List of apps installed (optional):
   <br>Chocolatey package manager
-  <br>7-zip<br>AnyDesk<br>Auto Dark Mode<br>ONLYOffice Desktop Editors<br>Discord<br>Firefox<br>Java Runtime Environment<br>Microsoft Teams<br>Notepad++<br>OBS Studio<br>PowerToys<br>qBittorrent<br>Rufus<br>Spotify<br>Steam<br>Windows Terminal<br>VLC Media Player<br>Visual Studio Code<br>WinDynamicDesktop
-</details>
+  <br>7-zip<br>Microsoft PowerToys<br>Revo Uninstaller<br>VLC Media Player</details>
 <details>
  <summary>Optional features</summary>
-  Turn on Windows Subsystem for Linux
-  <br>Turn on Virtual Machine
+  Turn on Windows Subsystem for Linux (optional)<br>Turn on Virtual Machine (optional)<br>Turn on Hyper-V (optional)<br>Turn on dotNET 3.5 (optional)<br>Turn off Internet Explorer<br>Turn off Work Folders<br>Turn off Windows Hello Face<br>Turn off Math Recognizer
 </details>
 <details>
  <summary>Privacy</summary>
-  Fully turn off all data collection/telemetry (level full, optional)
+  Turn off all data collection/telemetry (optional)
   <br>O&OShutup10 config (optional)
   <br>Turn off maps updates
   <br>Turn off feedback
@@ -89,7 +86,6 @@ List of apps removed by default:
   <br>Turn off disk defragmentation (user-choice basis)
   <br>Set BIOS time to UTC
 </details>
-
 <details>
  <summary>Windows Explorer</summary>
   Set Explorer to open This PC instead of Quick access
@@ -108,22 +104,6 @@ List of apps removed by default:
 ## ⚠️ Compatibility
 CleanWin is compatible with the Windows 10 October 2020 update.  
 It could be working on older Windows builds, but it is neither officially tested nor supported.
-
-&nbsp;
-
-## ❔ FAQ (Frequently Asked Questions)
-
-**Q:** Can I use CleanWin safely?  
-**A:** No, you have to understand what the functions do and what will be the implications for you if you run them. **If you're not sure what the script does, do not attempt to run it!**
-
-**Q:** I've used CleanWin and it did something I don't like, how can I undo it?  
-**A:** For every tweak, there is also a corresponding function which restores the default settings. The default is considered freshly installed Windows 10 or Windows Server 2016 with no adjustments made during or after the installation. Use the tweaks to create and run new preset. Alternatively, since some functions are just automation for actions which can be done using GUI, find appropriate control and modify it manually.
-
-**Q:** I've run CleanWin and it broke my computer / killed someone / caused an apocalypse.  
-**A:** I don't care, and that's not a question.
-
-**Q:** I'm using a tweak for &lt;feature&gt; on my installation, can you add it?  
-**A:** Submit a PR, create a feature request issue or drop me a message. 
 
 &nbsp;
 
