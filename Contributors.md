@@ -6,7 +6,7 @@ Special thanks to:
  [Keshav](https://t.me/Keshav_366)  
  [Microsoft](https://microsoft.com)  
  [Pulkit](https://t.me/Pulkit077)   
- [PS2EXE](https://gallery.technet.microsoft.com/scriptcenter/PS2EXE-GUI-Convert-e7cb69d5)
+ [PS2EXE](https://gallery.technet.microsoft.com/scriptcenter/PS2EXE-GUI-Convert-e7cb69d5)   
  [Royal Turd](https://t.me/royal_turd)   
  [Stack Overflow](https://stackoverflow.com)     
  [Sycnex](https://github.com/Sycnex)      
