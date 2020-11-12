@@ -1,4 +1,4 @@
-## 🧑🏽‍🤝‍🧑🏽 Contributors List
+## 🧑🏽‍🤝‍🧑🏽
 Special thanks to:  
  [Chris Titus](https://github.com/ChrisTitusTech)   
  [Davesh](https://t.me/Mr_Agarwal)  
