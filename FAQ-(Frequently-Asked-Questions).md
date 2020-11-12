@@ -1,4 +1,4 @@
-## ❔ FAQ (Frequently Asked Questions)
+## ❔🧠💭
 
 **Q:** **Can I use CleanWin safely?**   
 **A:** No, you have to understand what the functions do and what will be the implications for you if you run them. **If you're not sure what it does, do not attempt to run it!**
