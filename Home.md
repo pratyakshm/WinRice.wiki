@@ -1,7 +1,7 @@
 Welcome to the **CleanWin wiki**!  
 
 
-### Important links:
+### Links:
 [Documentation](https://github.com/PratyakshM/CleanWin/wiki/Documentation)  
 
 [Frequently Asked Questions](https://github.com/pratyakshm/CleanWin/wiki/FAQ-(Frequently-Asked-Questions))  
