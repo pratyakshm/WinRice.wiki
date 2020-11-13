@@ -8,7 +8,7 @@ Welcome to the **CleanWin wiki**!
 
 [Releases](https://github.com/PratyakshM/CleanWin/releases)  
 
-[Future plans / To-do](https://github.com/pratyakshm/CleanWin/wiki/Future-plans)  
+[To-do](https://github.com/pratyakshm/CleanWin/wiki/To-do(s))  
 
 [Contributors list](https://github.com/PratyakshM/CleanWin/wiki/Contributors)  
 
