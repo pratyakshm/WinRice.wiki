@@ -2,7 +2,7 @@
  [Alexander](https://github.com/yaalex3) - Testing    
  [Chris Titus](https://github.com/ChrisTitusTech) - Base   
  [Davesh Agarwal](https://github.com/davesh121) - Testing    
- [Keshav Joshi](https://t.me/Keshav_366) - Feature ideas      
+ [Keshav Joshi](https://github.com/KeshavJ0shi) - Feature ideas      
  [Microsoft](https://microsoft.com) - Help   
  [Pulkit Agarwal](https://github.com/Pulkit077) - Feature ideas     
  [Rudra Pratap Singh](https://github.com/royalturd) - Testing    
