@@ -1,5 +1,6 @@
 ## 🧑🏽‍🤝‍🧑🏽
- [Alexander](https://github.com/yaalex3) - Testing    
+ [Alexander](https://github.com/yaalex3) - Testing   
+ [Avinash Reddy](https://github.com/AvinashReddy3108) - Feature ideas
  [Chris Titus](https://github.com/ChrisTitusTech) - Base   
  [Davesh Agarwal](https://github.com/davesh121) - Testing    
  [Keshav Joshi](https://github.com/KeshavJ0shi) - Feature ideas      
