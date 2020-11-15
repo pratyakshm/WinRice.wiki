@@ -1,5 +1,5 @@
 ### Pending: 
-- Import all functions from Normal edition to GUI
+- Import all functions from Normal edition to GUI to ensure flighting 
 ***
 ### Done:   
 - GUI support for CleanWin project    
