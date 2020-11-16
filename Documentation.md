@@ -14,7 +14,7 @@ CleanWin project aims to detox and tweak Windows 10, its recommended to run this
 &nbsp;
 
 ## 🚀 How to run
-1. Download your desired executable (.exe) file from the latest [GitHub Release](https://github.com/pratyakshm/CleanWin/releases/tag/0.7.1).
+1. Download your desired executable (.exe) file from the latest [GitHub Release](https://github.com/pratyakshm/CleanWin/releases/tag/0.3.2).
 2. Launch the executable and give it administrator privileges when asked.
 
 &nbsp;
