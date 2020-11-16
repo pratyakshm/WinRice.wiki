@@ -6,7 +6,7 @@
  [Keshav Joshi](https://github.com/KeshavJ0shi) - Feature ideas      
  [Microsoft](https://microsoft.com) - Help   
  [Pulkit Agarwal](https://github.com/Pulkit077) - Feature ideas     
- [Rudra Pratap Singh](https://github.com/royalturd) - Testing    
+ [Rudra Pratap Singh](https://github.com/royalturd) - Feature ideas and testing
  [Richard Newton](https://github.com/Sycnex) - Base for GUI variant   
 and everyone else who was directly or indirectly involved in this project.    
 
