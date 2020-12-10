@@ -2,14 +2,15 @@
  - [Description](#-description)
  - [How to run](#-how-to-run)
  - [List of tasks](#-list-of-tasks)  
- - [Compatibility](#%EF%B8%8F-compatibility)
+ - [Compatibility](#%EF%B8%8F-compatibility)   
+ - [Testing](#-testing)
  - [Frequently Asked Questions](#-faq-frequently-asked-questions)
  - [Discussion](#-discussion)
  
 &nbsp;
 
 ## ✨ Description
-CleanWin project aims to detox and tweak Windows 10, its recommended to run this after a fresh installation or upgrade of Windows.
+CleanWin is a project aimed to make a better Windows 10 for everyone. Please go through the [List of tasks below](#-list-of-tasks) to know what it does.
 
 &nbsp;
 
@@ -127,10 +128,14 @@ Yes, CleanWin now supports this feature. To use this, create a file called winst
 &nbsp;
 
 ## ⚠️ Compatibility
-CleanWin is compatible with the Windows 10 October 2020 update.  
-It could be working on older Windows builds, but it is neither officially tested nor support is provided.
+CleanWin is officially compatible with the Windows 10 October 2020 update. Every CleanWin release is tested for compatibility conflicts and issues.
+It could be working on older Windows builds, but isn't officially tested.
+To know more about the testing phase, please read [testing section here](#-testing).
 
 &nbsp;
+
+## 🧪 Testing
+Every CleanWin release is tested on the latest Windows 10 Pro or Enterprise RTM builds, with all available revisions upreved and updates patched. My PC is relatively less powerful (specs: i3-2100, 4GB DDR3 RAM, HD2000 iGPU) so its really difficult to test given the conditions. If somebody is willing to test CleanWin releases (in VM), please reach out to me via [Email](mailto:pratyakshm@protonmail.com) or [Telegram](https://t.me/pratyakshm). Please note that the testing phase isn't as simplified or easy as you might think, as long as you're not willing to exactly do what it requires (like using the latest Build with all the latest updates applied), you're not recommended to test. I do not want people to just fresh install a copy of latest RTM release in VM, do no updates and run the executables. Better not test in that case.
 
 ## 💬 Discussion
 Below are the links to my Telegram group & channel so you can receive updates on my work and discuss about CleanWin and technology in general!  
