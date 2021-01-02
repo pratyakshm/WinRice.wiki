@@ -9,6 +9,7 @@
  [Pulkit Agarwal](https://github.com/Pulkit077) - Feature ideas     
  [Rudra Pratap Singh](https://github.com/royalturd) - Feature ideas and testing    
  [Richard Newton](https://github.com/Sycnex) - GUI Base  
+[Silvia](https://github.com/xSylla) - Testing  
 and everyone else who was directly or indirectly involved in this project.    
 
 &nbsp;
