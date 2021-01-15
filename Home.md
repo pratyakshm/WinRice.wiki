@@ -10,8 +10,6 @@ Welcome to the **CleanWin wiki**!
 
 [Releases](https://github.com/PratyakshM/CleanWin/releases)  
 
-[To-do](https://github.com/pratyakshm/CleanWin/wiki/To-do(s))  
-
 [Contributors](https://github.com/PratyakshM/CleanWin/wiki/Contributors)  
 
 [Advanced usage](https://github.com/PratyakshM/CleanWin/wiki/Advanced-usage)  
