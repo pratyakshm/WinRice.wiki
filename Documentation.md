@@ -122,11 +122,6 @@ Apps removed (default):
 
 &nbsp;
 
-## 👩‍💻 Is it possible to install my own set of apps using a custom list?
-Yes, CleanWin now supports this feature. To use this, create a file called winstall.txt with your desired app monikers. You may take a look at this [sample winstall](https://raw.githubusercontent.com/pratyakshm/CleanWin/main/files/sample-winstall.txt) file to get an idea of how to do that. Ensure that winstall.txt is placed in the same directory as CleanWin. When CleanWin is running, it will ask if you want to install apps using custom winstall.txt file. Say "Y" to that to proceed. 
-
-&nbsp;
-
 ## ⚠️ Compatibility
 CleanWin is officially compatible with the Windows 10 October 2020 update. Every CleanWin release is tested for compatibility conflicts and issues.
 It could be working on older Windows builds, but isn't officially tested.
