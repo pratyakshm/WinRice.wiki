@@ -130,7 +130,7 @@ To know more about the testing phase, please read [testing section here](#-testi
 &nbsp;
 
 ## 🧪 Testing
-Every CleanWin release is tested on the latest Windows 10 Pro or Enterprise RTM builds, with all available revisions upreved and updates patched. My PC is relatively less powerful (specs: i3-2100, 4GB DDR3 RAM, HD2000 iGPU) so its really difficult to test given the conditions. If somebody is willing to test CleanWin releases (in VM), please reach out to me via [Email](mailto:pratyakshm@protonmail.com) or [Telegram](https://t.me/pratyakshm). Please note that the testing phase isn't as simplified or easy as you might think, as long as you're not willing to exactly do what it requires (like using the latest Build with all the latest updates applied), you're not recommended to test. I do not want people to just fresh install a copy of latest RTM release in VM, do no updates and run the executables. Better not test in that case.
+Each CleanWin release is tested on a fresh new copy of Windows 10 Pro with build (the latest available RTM revision). 
 
 ## 💬 Discussion
 Below are the links to my Telegram group & channel so you can receive updates on my work and discuss about CleanWin and technology in general!  
