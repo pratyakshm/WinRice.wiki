@@ -13,17 +13,17 @@ In this text file, we wrote **7zip.7zip** and **Microsoft.VisualStudioCode-User-
 You will need to make sure that the name of each app is separated with a new line.
 &nbsp;   
 ## Syntaxes
-#### ❌ Incorrect syntax:
+#### ❌ Incorrect:
 ```
-7zip.7zip Mozilla.Firefox Microsoft.WindowsTerminal
+7zip firefox terminal
 ```
-#### ⛔ Works but not recommended syntax:
+#### ⛔ Works but not recommended:
 ```
 7zip  
 vscode
 terminal 
 ````
-#### ✅ Correct syntax:
+#### ✅ Correct:
 ```
 7zip.7zip  
 Mozilla.Firefox
