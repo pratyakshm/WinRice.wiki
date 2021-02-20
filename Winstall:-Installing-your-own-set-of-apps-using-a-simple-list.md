@@ -16,7 +16,7 @@ You will need to make sure that the name of each app is separated with a new lin
 ```
 7zip firefox terminal
 ```
-#### ⛔ Works but not recommended:
+#### ⚠ Works but less recommended:
 ```
 7zip  
 vscode
