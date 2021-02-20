@@ -40,8 +40,8 @@ Even though an app moniker (firefox) is easier to write than writing app ID (Moz
 The best way to get these package IDs is by simply running the ```winget search <app>``` command in PowerShell.
 For example, if I want to get app ID for Visual Studio Code, I can do ```winget search vscode``` or ```winget search code```. Winget will take these 'monikers' and look them up its [package manifest repository](https://github.com/microsoft/winget-pkgs). It will then return to you the list of apps related to the provided moniker. This list will be categorized by parameters like Names, IDs, versions and matches (i.e the app names which best match with the moniker you provided).  
 You'll be specifically looking for the 'ID' section here.  
-
-### 🗣 Posting feedback
+&nbsp;
+## 🗣 Posting feedback
 **Recommended:** Please head over to the [Issues](https://github.com/pratyakshm/CleanWin/issues) section and post your feedback.   
 **Text me:** You can text me on [Telegram](https://t.me/pratyakshm). Please note that I'm less active there.   
 🐤 You can also tweet me: [@yopratyaksh](https://twitter.com/yopratyaksh).     
