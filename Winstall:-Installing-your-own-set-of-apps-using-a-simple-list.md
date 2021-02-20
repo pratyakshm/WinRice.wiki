@@ -39,4 +39,5 @@ For example, if I want to get app ID for Visual Studio Code, I can do ```winget 
 This is because the app moniker only vaguely defines the app you want to install. WinGet then fetches a list of matches related to your provided moniker and proceeds to install the best match.  
 
 Real scenario: if you run ```winget install firefox```, it will **NOT** install Firefox. This is because there are two Firefox release variants. One is **Firefox** (Global), and the other is **Firefox Chinese Taiwan**. To install the Global variant (which 99% people do), you will **NEED** to run ```winget install Mozilla.Firefox```, here ```Mozilla.Firefox``` being the app ID which is unique to every app.
+  
 This is the primary reason that providing app ID over app monikers is strongly recommended, and this is also the reason that in the above 'Syntaxes' section, I did not use 'Firefox' in the 'Works but not recommended' space.
