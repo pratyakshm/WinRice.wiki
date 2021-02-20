@@ -1,15 +1,14 @@
 ### CleanWin lets you install your desired apps using a simple text file.   
-⚠ You **will** need to install Windows Package Manager (WinGet) on your PC to use this feature. You can do this using CleanWin itself.   
-&nbsp;
+⚠ Winstall depends on 'WinGet' dependency. The easiest way to install WinGet is using CleanWin. Here are other methods to install WinGet, as recommended by Microsoft: [read here](https://github.com/microsoft/winget-cli#installing-the-client).
 
-How to create the file:
-- On the same directory as CleanWin, create a new text document (.txt) file called Winstall.txt. Filename is case sensitive.
+### Creating the Winstall text file
+- In your CleanWin folder, create a new Text Document (.txt) file called Winstall.txt (filename is case sensitive).
 - Open the file in your desired text editor and write your list of app IDs using the following syntax:
 ```
 7zip.7zip             
 Mozilla.Firefox
 ```
-In this text file, we wrote **7zip.7zip** and **Microsoft.VisualStudioCode-User-x64**. This simply means that the installer will install 7-Zip and Visual Studio Code (user). 
+In this text file, we wrote **7zip.7zip** and **Mozilla.Firefox**. This simply means that the installer will install 7-Zip and Mozilla Firefox (Global). 
 You will need to make sure that the name of each app is separated with a new line.
 &nbsp;   
 ## Syntaxes
@@ -30,14 +29,14 @@ Mozilla.Firefox
 Microsoft.WindowsTerminal
 ```
 &nbsp;
-## ❔Frequently Answered Questions   
-💭 **Where to get these App IDs (like Microsoft.VisualStudioCode-User-x64)?**    
+## ❓Frequently Answered Questions   
+❔ **What are App IDs?**  
+An App ID is something that defines what app package you are targetting, and it is unique to every app.  
+For example, ```winget install firefox``` can produce multiple app results, since there are two Firefox release variants: Global and Chinese Taiwan. This is the primary reason App ID exists.
+In case of something like Firefox, we need to specify which Firefox app to install, which is done using the App ID.   
+Even though an app moniker (firefox) is easier to write than writing app ID (Mozilla.Firefox), it might cause issues as shown in this example.
+
+💭 **Where to get these App IDs?**    
 The best way to get these package IDs is by simply running the ```winget search <app>``` command in PowerShell.
-For example, if I want to get app ID for Visual Studio Code, I can do ```winget search vscode``` or ```winget search code```. Winget will take these 'monikers' and look them up its [package manifest repository](https://github.com/microsoft/winget-pkgs). It will then provide you a detailed list of app names, IDs, versions and matches (i.e the app names which best match with the moniker you provided).  
-
-🤔 **If WinGet can find the apps using these monikers (such as, vscode and 7zip), why shall I provide the app ID?**  
-This is because the app moniker only vaguely defines the app you want to install. WinGet then fetches a list of matches related to your provided moniker and proceeds to install the best match.  
-
-Real scenario: if you run ```winget install firefox```, it will **NOT** install Firefox. This is because there are two Firefox release variants. One is **Firefox** (Global), and the other is **Firefox Chinese Taiwan**. To install the Global variant (which 99% people do), you will **NEED** to run ```winget install Mozilla.Firefox```, here ```Mozilla.Firefox``` being the app ID which is unique to every app.
-  
-This is the primary reason that providing app ID over app monikers is strongly recommended, and this is also the reason that in the above 'Syntaxes' section, I did not use 'Firefox' in the 'Works but not recommended' space.
+For example, if I want to get app ID for Visual Studio Code, I can do ```winget search vscode``` or ```winget search code```. Winget will take these 'monikers' and look them up its [package manifest repository](https://github.com/microsoft/winget-pkgs). It will then return to you the list of apps related to the provided moniker. This list will be categorized by parameters like Names, IDs, versions and matches (i.e the app names which best match with the moniker you provided).  
+You'll be specifically looking for the 'ID' section here.  
