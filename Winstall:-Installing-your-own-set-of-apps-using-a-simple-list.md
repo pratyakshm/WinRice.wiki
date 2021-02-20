@@ -15,7 +15,7 @@ You will need to make sure that the name of each app is separated with a new lin
 ```
 7zip
 vscode
-microsoft.windows.terminal
+Microsoft.WindowsTerminal
 ```
 #### ❌ Incorrect syntax:
 ```
