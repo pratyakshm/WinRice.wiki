@@ -10,7 +10,8 @@ How to create the file:
 Mozilla.Firefox
 ```
 In this text file, we wrote **7zip.7zip** and **Microsoft.VisualStudioCode-User-x64**. This simply means that the installer will install 7-Zip and Visual Studio Code (user). 
-You will need to make sure that the name of each app is separated with a new line.   
+You will need to make sure that the name of each app is separated with a new line.
+&nbsp;   
 ## Syntaxes
 #### ❌ Incorrect syntax:
 ```
@@ -28,7 +29,8 @@ terminal
 Mozilla.Firefox
 Microsoft.WindowsTerminal
 ```
-
+&nbsp;
+## ❔Frequently Answered Questions   
 💭 **Where to get these App IDs (like Microsoft.VisualStudioCode-User-x64)?**    
 The best way to get these package IDs is by simply running the ```winget search <app>``` command in PowerShell.
 For example, if I want to get app ID for Visual Studio Code, I can do ```winget search vscode``` or ```winget search code```. Winget will take these 'monikers' and look them up its [package manifest repository](https://github.com/microsoft/winget-pkgs). It will then provide you a detailed list of app names, IDs, versions and matches (i.e the app names which best match with the moniker you provided).  
