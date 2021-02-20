@@ -1,9 +1,9 @@
 ### CleanWin lets you install your desired apps using a simple text file.   
-⚠ You **will** need to install Chocolatey package manager on your PC to use this feature. You can do this using CleanWin itself.   
+⚠ You **will** need to install Windows Package Manager (WinGet) on your PC to use this feature. You can do this using CleanWin itself.   
 &nbsp;
 
 How to create the file:
-- On the same directory as CleanWin, create a new text document (.txt) file called ChocInstall.txt
+- On the same directory as CleanWin, create a new text document (.txt) file called Winstall.txt. Filename is case sensitive.
 - Open the file in your desired text editor and write your list of apps using the following syntax:
 ```
 7zip             
@@ -19,5 +19,5 @@ microsoft.windows.terminal
 ```
 #### ❌ Incorrect syntax:
 ```
-7zip vscode microsoft.windows.terminal
+7zip vscode Microsoft.WindowsTerminal
 ```
