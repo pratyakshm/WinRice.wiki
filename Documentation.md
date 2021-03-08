@@ -82,8 +82,8 @@ Uninstall all bloat apps:
  <summary>Tasks & Services</summary>
   Disable the following unnecessary services:
   <br>Turn off Windows Update delivery via P2P and LAN
-  <br>Turn off AutoPlay
-  <br>Turn off Autorun
+  <br>AutoPlay
+  <br>Autorun
   <br>Set BIOS time to UTC
   <br><br>Disable automatic Windows Updates
   <br><br>Disable the following unnecessary tasks:
