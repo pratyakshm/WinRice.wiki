@@ -1,5 +1,10 @@
 ### CleanWin lets you install your desired apps using a simple text file.   
-⚠ Winstall depends on 'WinGet' dependency. The easiest way to install WinGet is using CleanWin. Here are other methods to install WinGet, as recommended by Microsoft: [read here](https://github.com/microsoft/winget-cli#installing-the-client).
+⚠ Winstall depends on 'WinGet' dependency. 
+### Various methods to install WinGet
+- **Install WinGet** button in CleanWin GUI
+- Join [App Installer Preview](http://aka.ms/winget-InsiderProgram)
+- Join [Windows 10 Insider](https://insider.windows.com/)
+- Manually get the installer package on [GitHub Releases](https://github.com/microsoft/winget-cli/releases)
 
 ### Creating the Winstall text file
 - In your CleanWin folder, create a new Text Document (.txt) file called Winstall.txt (filename is case sensitive).
