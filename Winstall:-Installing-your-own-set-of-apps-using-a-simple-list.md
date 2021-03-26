@@ -48,6 +48,6 @@ You'll be specifically looking for the 'ID' section here.
 &nbsp;
 ## 🗣 Posting feedback
 **Recommended:** Please head over to the [Issues](https://github.com/pratyakshm/CleanWin/issues) section and post your feedback.   
-**Text me:** You can text me on [Telegram](https://t.me/yopratyakshm). Please note that I'm less active there.   
+**Text me:** You can text me on [Telegram](https://t.me/yopratyaksh). Please note that I'm less active there.   
 🐤 You can also tweet me: [@yopratyaksh](https://twitter.com/yopratyaksh).     
 📩 You can also mail me [here](mailto:pratyakshm@protonmail.com).
