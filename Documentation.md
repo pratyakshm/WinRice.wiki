@@ -1,5 +1,5 @@
 ## Contents
- - [Description](#-description)
+ - [Description](#-description---what-is-cleanwin)
  - [How to run](#-how-to-run)
  - [List of tasks](#-list-of-tasks)  
  - [Compatibility](#%EF%B8%8F-compatibility)   
