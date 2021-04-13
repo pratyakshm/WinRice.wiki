@@ -10,7 +10,7 @@
 &nbsp;
 
 ## ✨ Description - What is CleanWin?
-CleanWin is an open source project aimed at making Windows 10 a fast and clutter free experience for everyone. CleanWin performs a number of changes to your PC, some amongst them are debloating apps, setting up recommended policies for Windows Update, limiting data collection, cleaning up the UI, etc.
+There isn't one - use it or frick off.
 &nbsp;
 
 ## 🚀 How to run
