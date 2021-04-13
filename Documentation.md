@@ -19,7 +19,7 @@ CleanWin is an open source project aimed at making Windows 10 a fast and clutter
 
 &nbsp;
 
-## 📝 List of tasks:
+## 📝 List of tasks
 This section contains the list of tasks that CleanWin performs. They're grouped in the following categories (sorted by alphabetical order):
 
 ### Apps & Features
