@@ -10,7 +10,7 @@
 &nbsp;
 
 ## ✨ Description - What is CleanWin?
-There isn't one - use it or frick off.
+Probably the simplest and most straight forward project on 🌍 that makes Windows 10 so fast - its beyond your imagination.
 &nbsp;
 
 ## 🚀 How to run
@@ -204,8 +204,8 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
 
 
 ## ⚠️ Compatibility
-CleanWin is officially compatible with the Windows 10 October 2020 update. Every CleanWin release is tested for compatibility conflicts and issues.
-It could be working on older Windows builds, but isn't officially tested.
+CleanWin is officially compatible with Windows 10 20H2 and Windows 10 21H1. Every CleanWin release is tested for compatibility conflicts and issues.
+CleanWin could be working on older Windows builds, but isn't officially tested or supported.
 To know more about the testing phase, please read [testing section here](#-testing).
 
 &nbsp;
