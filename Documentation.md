@@ -212,4 +212,4 @@ To know more about the testing phase, please read [testing section here](#-testi
 
 ## 🧪 Testing
 Each CleanWin release is tested on a fresh new copy of Windows 10 Pro with build (the latest available RTM revision). 
-   - CleanWin v0.3.7 is tested on Windows 10 Pro 20H2 Build 19042.928 in Semi Annual Servicing Channel and Windows 10 Pro Dev Build 21370 in Dev Channel.
+   - CleanWin v0.3.7.1 is tested on Windows 10 Pro 20H2 Build 19042.964 in Semi Annual Servicing Channel and Windows 10 Pro Dev Build 21376 in Dev Channel.
