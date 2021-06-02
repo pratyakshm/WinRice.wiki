@@ -27,6 +27,8 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
   <summary>Apps</summary>
 
   - Apps installed:
+  
+    - HEVC Video Extensions
     - Windows Package Manager ([GitHub](https://github.com/microsoft/winget-cli/))
     - [7-zip](https://www.7-zip.org/)
     - Install your desired apps using [Winstall](https://github.com/pratyakshm/CleanWin/wiki/Winstall:-Installing-your-own-set-of-apps-using-a-simple-list).
@@ -42,6 +44,7 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
     - Get Help      
     - Get started  
     - Groove Music 
+    - HEVC Video Extensions
     - Mail and Calendar  
     - Messaging  
     - Maps  
@@ -63,13 +66,21 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
     - Sticky Notes  
     - Skype
     - Voice Recorder
-    - Windows Terminal
     - Whiteboard
     - Weather
     - Xbox
     - Xbox Game bar
     - Your Phone
+
+  - Unpin the following apps from Taskbar:
+    - Mail
+    - Microsoft Store
+    - Office
+    - Xbox
+
   - More changes include:
+
+    - Add the classic Windows Photo Viewer desktop app into the "Open with" menu for the following extensions: JPG, JPEG, GIF and PNG. 
     - Turn off automatic/silent installation of "suggested apps" / bloatware in layman's terms.
 </details>
 
@@ -80,10 +91,8 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
     - Windows Subsystem for Linux
     - dotNET 3.5 
 
-
   - Features uninstalled:
     - Hello Face
-    - Internet Explorer
     - Math Recognizer
     - Microsoft Paint (Desktop app)
     - OpenSSH Client
@@ -107,8 +116,9 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
   - Activity History
   - Advertising ID 
   - App suggestions
-  - Feedback
-  - Inking personalization
+  - Background apps
+  - Feedback notifications
+  - Inking & typing personalization
   - Location tracking 
   - Maps updates
   - Online speech recognition
@@ -178,13 +188,13 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
   - Turn off Reserved Storage
     - This setting will only take place after an update is installed.
   - Set BIOS time to UTC
+  - Turn on Storage Sense
+  - Turn on Num lock on startup
   </details>
-
-</details>
 
 
 ### Windows Explorer
-<details><summary>Cleanup</summary>
+<details><summary>Core changes</summary>
 
 #### Hide/cleanup the following:
   -  3D Objects
@@ -193,23 +203,16 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
   -  News and interests
   -  Search bar
   -  Task View button</details>
-<details><summary>Improvements</summary>
+<details><summary>More changes</summary>
 
   - Set This PC as default view
   - Turn off sticky keys prompt
   - Use Print Screen key to open Snip & Sketch overlay
-</details>
-
+</details>## # ## ## 
 &nbsp;
 
 
 ## ⚠️ Compatibility
-CleanWin is officially compatible with Windows 10 20H2 and Windows 10 21H1. Every CleanWin release is tested for compatibility conflicts and issues.
-CleanWin could be working on older Windows builds, but isn't officially tested or supported.
-To know more about the testing phase, please read [testing section here](#-testing).
-
-&nbsp;
-
-## 🧪 Testing
-Each CleanWin release is tested on a fresh new copy of Windows 10 Pro with build (the latest available RTM revision). 
-   - CleanWin v0.3.7.1 is tested on Windows 10 Pro 20H2 Build 19042.964 in Semi Annual Servicing Channel and Windows 10 Pro Dev Build 21376 in Dev Channel.
+CleanWin is officially compatible with Windows 10 21H1 and  Windows 10 20H2.
+Each CleanWin release is tested on a fresh new copy of both Windows 10 Pro Semi Annual and Insider Dev channel. 
+   - CleanWin v0.3.8 is tested on Windows 10 Pro 21H1 Build 19043.685 in Semi Annual Servicing Channel and Windows 10 Pro Dev Build 21390 in Insider Dev Channel.
