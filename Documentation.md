@@ -229,9 +229,20 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
   - Use Print Screen key to open Snip & Sketch overlay
 </details>
 &nbsp;
-
+***
 
 ## ⚠️ OS Builds compatibility
 CleanWin is officially compatible with Windows 10 21H1 and  Windows 10 20H2.
 Each CleanWin release is tested on a fresh new copy of both Windows 10 Pro Semi Annual and Insider Dev channel. 
    - CleanWin v0.3.8 is tested on Windows 10 Pro 21H1 Build 19043.685 in Semi Annual Servicing Channel and Windows 10 Pro Dev Build 21390 in Insider Dev Channel.
+
+## 🤕Known issues
+I'm tracking currently known issues [here](https://github.com/pratyakshm/CleanWin/issues/16).
+
+## <❤️> Microsoft Docs
+- [Windows 10 Release Information](https://docs.microsoft.com/en-us/windows/release-information/)
+- [Windows 10 21H1 "May 2021 Update" - Known Issues tracker](https://docs.microsoft.com/en-us/windows/release-information/status-windows-10-21h1)
+- [Windows Blog](https://blogs.windows.com/)
+
+## Advanced usage
+  - Run CleanWin with your own custom preset - [Read here](https://github.com/pratyakshm/CleanWin/wiki/Using-a-custom-preset)
