@@ -2,10 +2,13 @@
  - [Description](#-description---what-is-cleanwin)
  - [How to run](#how-to-run)
  - [List of tasks](#list-of-tasks)  
+ - [Known issues](#known-issues)
  - [Compatibility](#%EF%B8%8F-os-builds-compatibility)   
+ - [Microsoft Docs](#%EF%B8%8F-microsoft-docs)
  
 &nbsp;
 
+***
 ## ✨ Description - What is CleanWin?
 Probably the simplest and most straight forward project on 🌍 that makes Windows 10 so fast - its beyond your imagination.   
 &nbsp;
@@ -228,16 +231,17 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
   - Turn off sticky keys prompt
   - Use Print Screen key to open Snip & Sketch overlay
 </details>
-&nbsp;
+
 ***
+
+
+## 🤕Known issues
+I'm tracking currently known issues [here](https://github.com/pratyakshm/CleanWin/issues/16).
 
 ## ⚠️ OS Builds compatibility
 CleanWin is officially compatible with Windows 10 21H1 and  Windows 10 20H2.
 Each CleanWin release is tested on a fresh new copy of both Windows 10 Pro Semi Annual and Insider Dev channel. 
    - CleanWin v0.3.8 is tested on Windows 10 Pro 21H1 Build 19043.685 in Semi Annual Servicing Channel and Windows 10 Pro Dev Build 21390 in Insider Dev Channel.
-
-## 🤕Known issues
-I'm tracking currently known issues [here](https://github.com/pratyakshm/CleanWin/issues/16).
 
 ## <❤️> Microsoft Docs
 - [Windows 10 Release Information](https://docs.microsoft.com/en-us/windows/release-information/)
