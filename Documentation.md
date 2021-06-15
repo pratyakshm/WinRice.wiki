@@ -239,7 +239,7 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
 I'm tracking currently known issues [here](https://github.com/pratyakshm/CleanWin/issues/16).
 
 ## ⚠️ OS Builds compatibility
-CleanWin is officially compatible with Windows 10 21H1 and  Windows 10 20H2.
+CleanWin is officially compatible with Windows 11 OS build 21996, Windows 10 21H1 and 20H2.
 Each CleanWin release is tested on a fresh new copy of both Windows 10 Pro Semi Annual and Insider Dev channel. 
    - CleanWin v0.3.8 is tested on Windows 10 Pro 21H1 Build 19043.685 in Semi Annual Servicing Channel and Windows 10 Pro Dev Build 21390 in Insider Dev Channel.
 
