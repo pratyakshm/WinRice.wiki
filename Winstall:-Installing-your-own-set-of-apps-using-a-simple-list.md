@@ -9,6 +9,8 @@
 ### Creating the list
 
 In the same folder as CleanWin PS1/EXE, create a file named `Winstall.txt` (case-sensitive).  
+**Note:** If you're running the latest code from main branch, Winstall.txt shall be created in the current directory of your PowerShell window.  
+ Use `Get-Location` command to find out your current directory in PowerShell.
 - If you are using CleanWin v0.3.8 or below, use the following syntax:
 ```
 7zip.7zip             
