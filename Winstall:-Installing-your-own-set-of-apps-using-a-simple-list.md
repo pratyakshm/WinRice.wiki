@@ -7,16 +7,29 @@
 - Manually get the installer package on [GitHub Releases](https://github.com/microsoft/winget-cli/releases)
 
 ### Creating the Winstall text file
-- In your CleanWin folder, create a new Text Document (.txt) file called Winstall.txt (filename is case sensitive).
-- Open the file in your desired text editor and write your list of app IDs using the following syntax:
+`⚠️- Starting with the next version of CleanWin, creation of Winstall.txt is going to get simpler and better than ever. Continue reading to know more.` 
+- In the same folder as CleanWin PS1/EXE, create a file named `Winstall.txt` (case-sensitive).  
+- For versions upto v0.3.8, use the following syntax:
 ```
 7zip.7zip             
 Mozilla.Firefox
 ```
-In this text file, we wrote **7zip.7zip** and **Mozilla.Firefox**. This simply means that the installer will install 7-Zip and Mozilla Firefox (Global). 
-You will need to make sure that the name of each app is separated with a new line.
+Since we wrote App IDs for 7zip and Mozilla Firefox, it will install those two apps.
+&nbsp;
+
+- For people running the latest code from main branch, use the following NEWER syntax:
+```
+Firefox
+Visual Studio Code
+Windows Terminal
+7zip
+```
+The newer syntax is clearly more user friendly, hence it will be used starting the next release of CleanWin. To try it now, you may run the latest code from main branch.
+
+
 &nbsp;   
 ## Syntaxes
+`⚠️Users who are running the latest code from main branch are not supposed to follow these syntaxes.`
 #### ❌ Incorrect:
 ```
 7zip firefox terminal
