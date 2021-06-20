@@ -3,7 +3,7 @@
 ### Various methods to install WinGet (skip this step if you already have WinGet installed)
 - **Install WinGet** button in CleanWin GUI
 - Join [App Installer Preview](http://aka.ms/winget-InsiderProgram)
-- Join [Windows 10 Insider](https://insider.windows.com/)
+- Join [Windows Insider Program](https://insider.windows.com/)
 - Manually get the installer package on [GitHub Releases](https://github.com/microsoft/winget-cli/releases)
 
 ### Creating the Winstall text file
