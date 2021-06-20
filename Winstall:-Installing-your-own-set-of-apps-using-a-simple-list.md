@@ -4,12 +4,12 @@
 - **Install WinGet** button in CleanWin GUI
 - Join [App Installer Preview](http://aka.ms/winget-InsiderProgram)
 - Join [Windows Insider Program](https://insider.windows.com/)
-- Manually get the installer package on [GitHub Releases](https://github.com/microsoft/winget-cli/releases)
+- Manually get the .APPXBUNDLE file on [GitHub Releases](https://github.com/microsoft/winget-cli/releases/latest)
 
-### Creating the Winstall text file
-`⚠️- Starting with the next version of CleanWin, creation of Winstall.txt is going to get simpler and better than ever. Continue reading to know more.` 
-- In the same folder as CleanWin PS1/EXE, create a file named `Winstall.txt` (case-sensitive).  
-- For versions upto v0.3.8, use the following syntax:
+### Creating the list
+
+In the same folder as CleanWin PS1/EXE, create a file named `Winstall.txt` (case-sensitive).  
+- If you are using CleanWin v0.3.8 or below, use the following syntax:
 ```
 7zip.7zip             
 Mozilla.Firefox
@@ -17,16 +17,14 @@ Mozilla.Firefox
 Since we wrote App IDs for 7zip and Mozilla Firefox, it will install those two apps.
 &nbsp;
 
-- For people running the latest code from main branch, use the following NEWER syntax:
+- If you are using the latest code from the main branch, use a simpler syntax like the one below:
 ```
 Firefox
 Visual Studio Code
 Windows Terminal
 7zip
 ```
-The newer syntax is clearly more user friendly, hence it will be used starting the next release of CleanWin. To try it now, you may run the latest code from main branch.
-
-
+Future releases of CleanWin will come with support for the newer syntax.
 &nbsp;   
 ## Syntaxes
 `⚠️Users who are running the latest code from main branch are not supposed to follow these syntaxes.`
@@ -34,18 +32,13 @@ The newer syntax is clearly more user friendly, hence it will be used starting t
 ```
 7zip firefox terminal
 ```
-#### ⚠ Works but less recommended:
-```
-7zip  
-vscode
-terminal 
-````
 #### ✅ Correct:
 ```
 7zip.7zip  
 Mozilla.Firefox
 Microsoft.WindowsTerminal
 ```
+**TL;DR:** Unless using code from the main branch, write App IDs with line breaks.
 &nbsp;
 ## ❓Frequently Answered Questions   
 ❔ **What are App IDs?**  
