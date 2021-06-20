@@ -19,7 +19,7 @@ Mozilla.Firefox
 Since we wrote App IDs for 7zip and Mozilla Firefox, it will install those two apps.
 &nbsp;
 
-- If you are using the latest code from the main branch, use a simpler syntax like the one below:
+- If you are using the latest code from the main branch, use the following newer and simpler syntax:
 ```
 Firefox
 Visual Studio Code
