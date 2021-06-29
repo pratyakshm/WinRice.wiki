@@ -1,17 +1,16 @@
 ### CleanWin lets you install your desired apps using a simple text file.   
 ⚠ Winstall depends on 'WinGet' dependency. 
 ### Various methods to install WinGet (skip this step if you already have WinGet installed)
-- **Install WinGet** button in CleanWin GUI
-- Join [App Installer Preview](http://aka.ms/winget-InsiderProgram)
-- Join [Windows Insider Program](https://insider.windows.com/)
-- Manually get the .APPXBUNDLE file on [GitHub Releases](https://github.com/microsoft/winget-cli/releases/latest)
+- **Install WinGet** button in CleanWin GUI.
+- Join [App Installer Preview](http://aka.ms/winget-InsiderProgram).
+- Join [Windows Insider Program](https://insider.windows.com/).
+- Get the MSIXBUNDLE installer file on [GitHub Releases](https://github.com/microsoft/winget-cli/releases/latest) and manually sideload it.
 
 ### Creating the list
 
 In the same folder as CleanWin PS1/EXE, create a file named Winstall.txt.  
 **Note:** Winstall.txt shall be created in the current directory of your PowerShell window.  
  Use `Get-Location` command to find out your current directory in PowerShell.
-Since we wrote App IDs for 7zip and Mozilla Firefox, it will install those two apps.
 &nbsp;
 
 - This syntax installs Firefox, Visual Studio Code, Windows Terminal and 7zip.
