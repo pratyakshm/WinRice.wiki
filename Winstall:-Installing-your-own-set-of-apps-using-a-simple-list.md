@@ -4,7 +4,7 @@
 - **Install WinGet** button in CleanWin GUI.
 - Join [App Installer Preview](http://aka.ms/winget-InsiderProgram).
 - Join [Windows Insider Program](https://insider.windows.com/).
-- Get the MSIXBUNDLE installer file on [GitHub Releases](https://github.com/microsoft/winget-cli/releases/latest) and manually sideload it.
+- Get the MSIXBUNDLE installer file on [GitHub Releases](https://github.com/microsoft/winget-cli/releases/latest) and install it.
 
 ### Creating the list
 
