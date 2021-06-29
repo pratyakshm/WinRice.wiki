@@ -84,7 +84,6 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
     - Print 3D
     - People  
     - Sway
-    - Snip & Sketch
     - Sticky Notes  
     - Skype
     - Voice Recorder
@@ -147,12 +146,13 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
   - Tailored Experiences
   - Telemetry
   - Websites' access to language list to provide loaclly relevant content
+#### Turn on the following:
+  - Clipboard history
   </details>
 
 <details><summary>Security</summary>
 
   - Turn on auto login post restart after Windows is updated.
-  - Turn off Meltdown compatibility.
 </details>
 
 
@@ -241,7 +241,7 @@ I'm tracking currently known issues [here](https://github.com/pratyakshm/CleanWi
 ## ⚠️ OS Builds compatibility
 CleanWin is officially compatible Windows 10 21H1 and 20H2. CleanWin experimentally supports Windows 11 as well.
 Each CleanWin release is tested on a fresh new copy of both Windows 10 Pro Semi Annual and Insider Dev channel. 
-   - CleanWin v0.3.8 is tested on Windows 10 Pro 21H1 Build 19043.685 in Semi Annual Servicing Channel and Windows 10 Pro Dev Build 21390 in Insider Dev Channel.
+   - CleanWin v0.9 is tested on Windows 10 Pro 21H1 Build 19043.1052 in Semi Annual Servicing Channel and Windows 11 Pro Dev Build 22000.51 in Insider Dev Channel.
 
 ## <❤️> Microsoft Docs
 - [Introducing Windows 11](https://blogs.windows.com/windowsexperience/2021/06/24/introducing-windows-11/)
