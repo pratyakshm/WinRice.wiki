@@ -1,5 +1,5 @@
 ### CleanWin lets you install your own set of apps that you use, using a text file.
-⚠ Winstall depends on 'WinGet' dependency. 
+⚠ Winstall depends on '[WinGet](https://github.com/microsoft/winget-cli)' dependency. 
 ### Methods to install WinGet (skip this step if you already have WinGet installed)
 - **Install WinGet** button in CleanWin GUI.
 - Join [App Installer Preview](http://aka.ms/winget-InsiderProgram).
