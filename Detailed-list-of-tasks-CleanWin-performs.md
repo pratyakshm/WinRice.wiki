@@ -1,9 +1,5 @@
-# List of changes performed
-This section contains the list of tasks that CleanWin performs. They're grouped in the following categories:   
-`💡 Tap on the points starting with a triangular bullet to expand or collapse them`
-
-## Apps & Features
-### Apps
+# Apps & Features
+## Apps
   - Apps installed:
     - [7-zip](https://www.7-zip.org/)
     - HEVC Video Extensions
@@ -55,7 +51,7 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
     - Add the classic Windows Photo Viewer desktop app into the "Open with" menu for the following extensions: JPG, JPEG, GIF and PNG. 
     - Turn off automatic/silent installation of "suggested apps" / bloatware in layman's terms.
 
-### Features
+## Features
   - Features installed:
     - Windows Subsystem for Linux
     - dotNET 3.5 
@@ -76,9 +72,9 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
     - XPS Viewer
     - XPS Printer
 
-## Privacy & Security
+# Privacy & Security
 
-### Turn off the following:
+## Turn off the following:
   - Activity History
   - Advertising ID 
   - App suggestions
@@ -92,16 +88,16 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
   - Telemetry
   - Websites' access to language list to provide loaclly relevant content
    
- ### Turn on the following:
+ ## Turn on the following:
   - Clipboard history 
   </details>
 
 
 
-## Tasks & Services
-### Tasks
+# Tasks & Services
+## Tasks
 
-#### Turn off the following tasks:
+### Turn off the following tasks:
 - Consolidator
 - DmClient
 - DmClientOnScenarioDownload
@@ -114,7 +110,7 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
 - UsbCeip
   </details>
 
-### Services
+## Services
 
 #### Turn off the following services:
 - DiagTrack
@@ -128,7 +124,7 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
 - SharedAccess
 - TrkWks
 
-### Windows Update
+## Windows Update
 - Setup Windows Update with the following settings:
   - Turn off automatic updates
   - Do not auto restart PC if users are signed in
@@ -139,7 +135,7 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
   - Auto login to PC post update
 - Reset Windows Update is also available for users who want to switch back to stock Windows Update settings.
 
-### More changes
+## More changes
   - Turn off AutoPlay
   - Turn off Autorun
   - Turn off Reserved Storage
@@ -149,16 +145,16 @@ This section contains the list of tasks that CleanWin performs. They're grouped 
   - Turn on Num lock on startup
 
 
-## Windows Explorer
-### Core changes
-#### Hide/cleanup the following:
+# Windows Explorer
+## Core changes
+### Hide/cleanup the following:
   -  3D Objects
   -  Cortana button
   -  Meet now button
   -  News and interests
   -  Search bar
   -  Task View button</details>
-### More changes
+## More changes
   - Set This PC as default view
   - Turn off sticky keys prompt
   - Use Print Screen key to open Snip & Sketch overlay
