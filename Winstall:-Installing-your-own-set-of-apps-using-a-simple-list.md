@@ -1,12 +1,12 @@
-### CleanWin lets you install your desired apps using a simple text file.   
+### CleanWin lets you install your own set of apps that you use, using a text file.
 ⚠ Winstall depends on 'WinGet' dependency. 
-### Various methods to install WinGet (skip this step if you already have WinGet installed)
+### Methods to install WinGet (skip this step if you already have WinGet installed)
 - **Install WinGet** button in CleanWin GUI.
 - Join [App Installer Preview](http://aka.ms/winget-InsiderProgram).
 - Join [Windows Insider Program](https://insider.windows.com/).
 - Get the MSIXBUNDLE installer file on [GitHub Releases](https://github.com/microsoft/winget-cli/releases/latest) and install it.
 
-### Creating the list
+### Creating the file Winstall.txt
 
 In the same folder as CleanWin PS1/EXE, create a file named Winstall.txt.  
 **Note:** Winstall.txt shall be created in the current directory of your PowerShell window.  
@@ -20,21 +20,16 @@ Visual Studio Code
 Windows Terminal
 7zip
 ```
+
+You can use a similar syntax to create your own list.  
+For example, if you want to install Anydesk, Telegram, Signal, etc., you may use the following:
+```
+Anydesk
+Telegram
+Signal
+```
 &nbsp;   
-## Syntaxes
-#### ❌ Incorrect:
-```
-7zip firefox terminal
-```
-#### ✅ Correct:
-```
-7zip
-Firefox
-Windows Terminal
-Visual Studio Code
-PowerToys
-```
-&nbsp;
+
 
 ## 🗣 Posting feedback
 **Recommended:** Please head over to the [Issues](https://github.com/pratyakshm/CleanWin/issues) section and post your feedback.   
