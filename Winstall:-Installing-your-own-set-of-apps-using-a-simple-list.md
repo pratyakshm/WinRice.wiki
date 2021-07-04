@@ -18,6 +18,7 @@ Visual Studio Code
 Windows Terminal
 7zip
 ```
+Just like this, you can install any app you want by just writing its name in Winstall.txt
 
 ## 🗣 I would love to hear from you
 **Recommended**: Please head over to the [Issues](https://github.com/pratyakshm/CleanWin/issues) section and post your feedback.     
