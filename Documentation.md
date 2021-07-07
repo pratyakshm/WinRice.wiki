@@ -54,7 +54,7 @@ CleanWin is officially compatible Windows 10 21H1 and 20H2. CleanWin experimenta
 Each CleanWin release is tested on a fresh new copy of both Windows 10 Pro Semi Annual and Insider Dev channel. 
    - CleanWin vNext is tested on Windows 10 Pro 21H1 Build 19043.1052 in Semi Annual Servicing Channel and Windows 11 Pro Dev Build 22000.51 in Insider Dev Channel.
 
-## <❤️> Microsoft Docs
+## <❤️/> Microsoft Docs
 - [Introducing Windows 11](https://blogs.windows.com/windowsexperience/2021/06/24/introducing-windows-11/)
 - [Windows 10 Release Information](https://docs.microsoft.com/en-us/windows/release-information/)
 - [Windows 10 21H1 "May 2021 Update" - Known Issues tracker](https://docs.microsoft.com/en-us/windows/release-information/status-windows-10-21h1)
