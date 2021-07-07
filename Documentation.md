@@ -10,7 +10,7 @@
 
 ***
 ## ✨ Description - What is CleanWin?
-Probably the simplest and most straight forward project on 🌍 that makes Windows 10 so fast - its beyond your imagination.   
+CleanWin removes a bunch of apps and automates a bunch of tasks that I do in a fresh Windows installation - including hardening privacy but without compromising on features and/or functionality of the OS.
 &nbsp;
 `
 💡 Read documentation properly before running CleanWin
