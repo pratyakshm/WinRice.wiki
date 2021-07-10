@@ -4,7 +4,7 @@ Welcome to the **CleanWin wiki**!
 ### Links:
 [Documentation](https://github.com/PratyakshM/CleanWin/wiki/Documentation)  
 
-[Using Winstall](https://github.com/pratyakshm/CleanWin/wiki/Winstall:-Installing-your-own-set-of-apps-using-a-simple-list)
+[Using Winstall](https://github.com/pratyakshm/CleanWin/wiki/Using-Winstall)
 
 [Frequently Asked Questions](https://github.com/pratyakshm/CleanWin/wiki/Frequently-Asked-Questions)  
 
