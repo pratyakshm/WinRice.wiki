@@ -2,7 +2,9 @@ Welcome to the **CleanWin wiki**!
 
 
 ### Links:
-[Documentation](https://github.com/PratyakshM/CleanWin/wiki/Documentation)  
+[Main document](https://github.com/pratyakshm/CleanWin/wiki/Documentation)  
+
+[Detailed list of tasks CleanWin performs](https://github.com/pratyakshm/CleanWin/wiki/Detailed-list-of-tasks-CleanWin-performs)  
 
 [Using Winstall](https://github.com/pratyakshm/CleanWin/wiki/Using-Winstall)
 
@@ -10,4 +12,8 @@ Welcome to the **CleanWin wiki**!
 
 [Releases](https://github.com/PratyakshM/CleanWin/releases)  
 
-[Contributors](https://github.com/PratyakshM/CleanWin/wiki/Contributors)  
+[Using a custom preset](https://github.com/pratyakshm/CleanWin/wiki/Using-a-custom-preset)
+
+[Contributors](https://github.com/pratyakshm/CleanWin/wiki/Contributors)  
+
+[Social](https://github.com/pratyakshm/CleanWin/wiki/Social)
