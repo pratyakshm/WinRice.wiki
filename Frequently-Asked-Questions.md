@@ -11,8 +11,8 @@
 **A:** This program comes with absolutely no warranty. Tap the photo below to learn more.  
 [![warranty.exe](https://i.imgur.com/lfqKSzz.png)](https://github.com/pratyakshm/CleanWin/blob/main/LICENSE#L589-L598)
 
-**Q:** **I've changed &lt;feature&gt; on my installation, can you add it?**   
-**A:** Submit a [Pull request](https://github.com/pratyakshm/CleanWin/pulls) with your code or create an [Issue](https://github.com/pratyakshm/CleanWin/issues) describing the feature.  
+**Q:** **Please add &lt;feature&gt; to CleanWin**   
+**A:** Submit a [Pull request](https://github.com/pratyakshm/CleanWin/pulls) with your code or create an [Issue](https://github.com/pratyakshm/CleanWin/issues) describing the feature. When I have time, I will review the feature. I like it and it gets merged.
 
 **Q:** **How is CleanWin tested?**  
 **A:** Read [this statement](https://github.com/PratyakshM/CleanWin/wiki/Documentation#%EF%B8%8F-os-builds-compatibility).
