@@ -1,7 +1,7 @@
-Welcome to the **CleanWin wiki**!  
+# Welcome to the **CleanWin wiki**!  
 
 
-### Links:
+## Links
 [Main document](https://github.com/pratyakshm/CleanWin/wiki/Documentation)  
 
 [Detailed list of tasks CleanWin performs](https://github.com/pratyakshm/CleanWin/wiki/Detailed-list-of-tasks-CleanWin-performs)  
