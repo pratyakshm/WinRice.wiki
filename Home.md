@@ -12,6 +12,8 @@
 
 [Releases](https://github.com/PratyakshM/CleanWin/releases)  
 
+[Reverting changes](https://github.com/pratyakshm/CleanWin/wiki/Reverting-changes)
+
 [Using a custom preset](https://github.com/pratyakshm/CleanWin/wiki/Using-a-custom-preset)
 
 [Contributors](https://github.com/pratyakshm/CleanWin/wiki/Contributors)  
