@@ -1,8 +1,8 @@
 # Apps & Features
 ## Apps
 ### Apps installed
-- 7-zip [Website](https://www.7-zip.org/)
-- HEVC Video Extensions (needed to play/stream uHD 4K content on Windows## )
+- 7-zip ([Website](https://www.7-zip.org/))
+- HEVC Video Extensions
 - Windows Package Manager CLI ([GitHub](https://github.com/microsoft/winget-cli/))
 - Use [Winstall](https://github.com/pratyakshm/CleanWin/wiki/Winstall:-Installing-your-own-set-of-apps-using-a-simple-list) to install your own apps
 - Use [winget import](https://docs.microsoft.com/en-us/windows/package-manager/winget/import) to install apps from an older Windows installation / device
@@ -41,8 +41,6 @@
 - Voice Recorder
 - Whiteboard
 - Weather
-- Xbox
-- Xbox Game bar
 - Your Phone
 ### Unpin the following apps from taskbar
 - Mail
