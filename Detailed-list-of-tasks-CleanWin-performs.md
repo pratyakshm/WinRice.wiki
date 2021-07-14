@@ -22,7 +22,7 @@
 - Mail and Calendar  
 - Messaging  
 - Maps  
-- Microsoft OneDrive (64-bit variants can also be uninstalled)
+- Microsoft OneDrive
 - Microsoft News  
 - Microsoft Solitaire Collection  
 - Mixed Reality Portal
