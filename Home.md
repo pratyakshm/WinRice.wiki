@@ -16,6 +16,8 @@
 
 [Using a custom preset](https://github.com/pratyakshm/CleanWin/wiki/Using-a-custom-preset)
 
+[Principles](https://github.com/pratyakshm/CleanWin/wiki/Principles)
+
 [Contributors](https://github.com/pratyakshm/CleanWin/wiki/Contributors)  
 
 [Social](https://github.com/pratyakshm/CleanWin/wiki/Social)
