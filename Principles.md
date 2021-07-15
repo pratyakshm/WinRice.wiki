@@ -11,5 +11,4 @@
 - Do NOT modify something that might conflict with OS Feature updates.
 - Do NOT modify something that might result in reduced OS functionality.
 - Do NOT modify something that might result in reduced app functionality (first party and third party).
-- Do NOT request/PR changes that do not add much value.
 - Do NOT add deprecated registry keys that are no longer in use by [supported OS versions](https://github.com/pratyakshm/CleanWin#latest-windows-version).
