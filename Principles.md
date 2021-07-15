@@ -7,4 +7,6 @@
 - Do NOT remove developer friendly inbox apps (instance: Windows Terminal).
 - Do NOT remove media apps such as Photos app.
 - Do NOT remove Xbox sub-apps like Xbox game bar or Xbox Identity Provider.
-- Do NOT change something that might conflict with Windows Feature updates.
+- Do NOT modify something that might conflict with OS Feature updates.
+- Do NOT modify something that might result in reduced OS functionality.
+- Do NOT modify something that might result in reduced app functionality (first party and third party).
