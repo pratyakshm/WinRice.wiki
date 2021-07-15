@@ -1,4 +1,5 @@
-# This page explains the principles of CleanWin
+# This page lists CleanWin principles
+#### If you are going to submit a feature request or contribute a feature, please read the following before starting to work on it. This is to avoid wasted effort.
 
 - Prefer usage of first party software over third party software (instance: WinGet).
 - Do NOT remove software tightly integrated to the OS such as Microsoft Edge.
