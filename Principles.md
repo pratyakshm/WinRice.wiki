@@ -1,7 +1,5 @@
 # This page explains the principles of CleanWin
 
-## Principles
-
 - Prefer usage of first party software over third party software (instance: WinGet).
 - Do NOT remove software tightly integrated to the OS such as Microsoft Edge.
 - Do NOT remove useful BUT unrecoverable software.
