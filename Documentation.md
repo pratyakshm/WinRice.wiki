@@ -4,7 +4,6 @@
  - [How to run](#-how-to-run)
  - [List of tasks](#-list-of-tasks)  
  - [Known issues](#-known-issues)
- - [Compatibility](#%EF%B8%8F-os-builds-compatibility)   
  - [Microsoft Docs](#%EF%B8%8F-microsoft-docs)
  
 &nbsp;
