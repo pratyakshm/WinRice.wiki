@@ -44,16 +44,18 @@ Or to run **GUI**, paste
 **Warning:** Its strongly recommended that users run CLI, since GUI is in maintenance mode.
 ### 2. GitHub release
    It's simple - tap [this link](https://github.com/pratyakshm/CleanWin/releases/latest) to get to the latest release or browse all releases [here](https://github.com/pratyakshm/CleanWin/releases).  
-***
-
-## 📝List of tasks 
-[Click here](https://github.com/pratyakshm/CleanWin/wiki/Detailed-list-of-tasks-CleanWin-performs) to check out the list of tasks.
 
 ***
 
 ## 🤕 Known issues
 I'm tracking currently known issues [here](https://github.com/pratyakshm/CleanWin/issues/16).
 
+***
+
+## License
+[GPL version 3](https://github.com/pratyakshm/CleanWin/blob/main/LICENSE) ©️ Pratyaksh Mehrotra ([@pratyakshm](https://github.com/pratyakshm)).
+
+***
 
 ## <❤️/> Microsoft Docs
 - [Introducing Windows 11](https://blogs.windows.com/windowsexperience/2021/06/24/introducing-windows-11/)
