@@ -1,5 +1,6 @@
 ## Contents
  - [Description](#-description---what-is-cleanwin)
+ - [Prerequisites](#%EF%B8%8F-prerequisites)
  - [How to run](#how-to-run)
  - [List of tasks](#list-of-tasks)  
  - [Known issues](#known-issues)
@@ -12,32 +13,37 @@
 ## ✨ Description - What is CleanWin?
 CleanWin removes a bunch of apps and automates a bunch of tasks that I do in a fresh Windows installation - including hardening privacy but without compromising on features and/or functionality of the OS.
 &nbsp;
-`
-💡 Read documentation properly before running CleanWin
-`
-## 🚀How to run
-   
-#### Method 1 (recommended): Running the latest release    
-   1. Download the latest release from [Releases](https://github.com/pratyakshm/CleanWin/releases).
-   2. Unzip the ZIP file.
-   3. Double tap to launch CLI or GUI.
-        - CleanWin prebuilt binaries that ship via GitHub releases will not run unless administrator priviliges are provided.
 
-#### Method 2: Running the latest code from main branch
+***
 
-   1. Choose if you want to run CleanWin CLI or GUI.
-   2. Copy its corresponding code from the below section.
-   3. Paste it into Windows PowerShell (Admin)  
-   
-  **CLI:**    
-   ```
-   Invoke-Expression ((New-Object System.Net.WebClient).DownloadString('https://git.io/JmqTS'))
-   ```
-  **GUI:**      
-   ```
-   Invoke-Expression ((New-Object System.Net.WebClient).DownloadString('https://git.io/Jqcr0'))
-   ```    
-⚠️ Code from main branch is not quality tested or validated, as oppossed to prebuilt binaries from GitHub releases. Proceed with caution.   
+## ✔️ Prerequisites
+### Windows Terminal  
+Get it from [Microsoft Store](https://www.microsoft.com/store/productId/9N0DX20HK701) (recommended method for automatic updates).  
+Other installation methods include: 
+   - Getting the latest release from [GitHub](https://github.com/microsoft/terminal/releases)
+   - Windows Package Manager CLI (winget): ``winget install --id=Microsoft.WindowsTerminal --source winget``   
+### Windows version
+CleanWin runs on the most recent Windows versions:
+- Windows 10 21H1 
+- Windows 11 21H2  
+Windows Pro or up is recommended for all features to work.  
+Older Windows versions are not supported.
+### Internet connection
+CleanWin needs an active internet connection for all features to work as documented.
+
+***
+
+## 🚀 How to run
+### You can use either of the two following methods:
+### 1. Main branch (recommended)
+Open Windows Terminal as Administrator.  
+To run **CLI**, paste  
+`Invoke-Expression ((New-Object System.Net.WebClient).DownloadString('https://git.io/JmqTS'))`   
+Or to run **GUI**, paste  
+`Invoke-Expression ((New-Object System.Net.WebClient).DownloadString('https://git.io/Jqcr0'))`   
+**Warning:** Its strongly recommended that users run CLI, since GUI is in maintenance mode.
+### 2. GitHub release
+   It's simple - tap [this link](https://github.com/pratyakshm/CleanWin/releases/latest) to get to the latest release or browse all releases [here](https://github.com/pratyakshm/CleanWin/releases).  
 ***
 
 ## 📝List of tasks 
@@ -45,14 +51,9 @@ CleanWin removes a bunch of apps and automates a bunch of tasks that I do in a f
 
 ***
 
-
-## 🤕Known issues
+## 🤕 Known issues
 I'm tracking currently known issues [here](https://github.com/pratyakshm/CleanWin/issues/16).
 
-## ⚠️ OS Builds compatibility
-CleanWin is officially compatible Windows 10 21H1 and 20H2. CleanWin experimentally supports Windows 11 as well.
-Each CleanWin release is tested on a fresh new copy of both Windows 10 Pro Semi Annual and Insider Dev channel. 
-   - CleanWin vNext is tested on Windows 10 Pro 21H1 Build 19043.1052 in Semi Annual Servicing Channel and Windows 11 Pro Dev Build 22000.51 in Insider Dev Channel.
 
 ## <❤️/> Microsoft Docs
 - [Introducing Windows 11](https://blogs.windows.com/windowsexperience/2021/06/24/introducing-windows-11/)
