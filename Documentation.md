@@ -2,7 +2,6 @@
  - [Description](#-description---what-is-cleanwin)
  - [Prerequisites](#%EF%B8%8F-prerequisites)
  - [How to run](#-how-to-run)
- - [List of tasks](#-list-of-tasks)  
  - [Known issues](#-known-issues)
  - [Microsoft Docs](#%EF%B8%8F-microsoft-docs)
  
