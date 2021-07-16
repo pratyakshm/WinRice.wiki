@@ -2,8 +2,9 @@
  - [Description](#-description---what-is-cleanwin)
  - [Prerequisites](#%EF%B8%8F-prerequisites)
  - [How to run](#-how-to-run)
- - [Known issues](#-known-issues)
+ - [Known issues](#-known-issues) 
  - [Microsoft Docs](#%EF%B8%8F-microsoft-docs)
+ - [License](#%EF%B8%8F-license)
  
 &nbsp;
 
@@ -48,13 +49,6 @@ Or to run **GUI**, paste
 ## 🤕 Known issues
 I'm tracking currently known issues [here](https://github.com/pratyakshm/CleanWin/issues/16).
 
-***
-
-## License
-[GPL version 3](https://github.com/pratyakshm/CleanWin/blob/main/LICENSE) ©️ Pratyaksh Mehrotra ([@pratyakshm](https://github.com/pratyakshm)).
-
-***
-
 ## <❤️/> Microsoft Docs
 - [Introducing Windows 11](https://blogs.windows.com/windowsexperience/2021/06/24/introducing-windows-11/)
 - [Windows 10 Release Information](https://docs.microsoft.com/en-us/windows/release-information/)
@@ -63,3 +57,8 @@ I'm tracking currently known issues [here](https://github.com/pratyakshm/CleanWi
 
 ## Advanced usage
   - Run CleanWin with your own custom preset - [Read here](https://github.com/pratyakshm/CleanWin/wiki/Using-a-custom-preset)
+
+***
+
+## ⚖️ License
+[GPL version 3](https://github.com/pratyakshm/CleanWin/blob/main/LICENSE) ©️ Pratyaksh Mehrotra ([@pratyakshm](https://github.com/pratyakshm))
