@@ -1,4 +1,4 @@
-# This page lists CleanWin principles
+# This page lists WinRice principles
 #### If you are going to submit a feature request or contribute a feature, please read the following before starting to work on it. This is to avoid wasted effort.
 
 - Prefer usage of first party software over third party software (instance: WinGet).
@@ -12,4 +12,4 @@
 - Do NOT modify something that might result in reduced OS functionality.
 - Do NOT modify something that might result in reduced app functionality (first party and third party).
 - Do NOT modify something that might result in degraded OS stability or security.
-- Do NOT add deprecated registry keys that are no longer in use by [supported OS versions](https://github.com/pratyakshm/CleanWin#latest-windows-version).
+- Do NOT add deprecated registry keys that are no longer in use by [supported OS versions](https://github.com/pratyakshm/WinRice#latest-windows-version).

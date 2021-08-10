@@ -4,7 +4,7 @@
 - 7-zip ([Website](https://www.7-zip.org/))
 - HEVC Video Extensions
 - Windows Package Manager CLI ([GitHub](https://github.com/microsoft/winget-cli/))
-- Use [Winstall](https://github.com/pratyakshm/CleanWin/wiki/Winstall:-Installing-your-own-set-of-apps-using-a-simple-list) to install your own apps
+- Use [Winstall](https://github.com/pratyakshm/WinRice/wiki/Winstall:-Installing-your-own-set-of-apps-using-a-simple-list) to install your own apps
 - Use [winget import](https://docs.microsoft.com/en-us/windows/package-manager/winget/import) to install apps from an older Windows installation / device
 - Update Widgets (Windows 11)
 ### Apps uninstalled

@@ -1,23 +1,23 @@
-# Welcome to the **CleanWin wiki**!  
+# Welcome to the **WinRice wiki**!  
 
 
 ## Links
-[Main document](https://github.com/pratyakshm/CleanWin/wiki/Documentation)  
+[Main document](https://github.com/pratyakshm/WinRice/wiki/Documentation)  
 
-[Detailed list of tasks CleanWin performs](https://github.com/pratyakshm/CleanWin/wiki/Detailed-list-of-tasks-CleanWin-performs)  
+[Detailed list of tasks WinRice performs](https://github.com/pratyakshm/WinRice/wiki/Detailed-list-of-tasks-WinRice-performs)  
 
-[Using Winstall](https://github.com/pratyakshm/CleanWin/wiki/Using-Winstall)
+[Using Winstall](https://github.com/pratyakshm/WinRice/wiki/Using-Winstall)
 
-[Frequently Asked Questions](https://github.com/pratyakshm/CleanWin/wiki/Frequently-Asked-Questions)  
+[Frequently Asked Questions](https://github.com/pratyakshm/WinRice/wiki/Frequently-Asked-Questions)  
 
-[Releases](https://github.com/PratyakshM/CleanWin/releases)  
+[Releases](https://github.com/PratyakshM/WinRice/releases)  
 
-[Reverting changes](https://github.com/pratyakshm/CleanWin/wiki/Reverting-changes)
+[Reverting changes](https://github.com/pratyakshm/WinRice/wiki/Reverting-changes)
 
-[Using a custom preset](https://github.com/pratyakshm/CleanWin/wiki/Using-a-custom-preset)
+[Using a custom preset](https://github.com/pratyakshm/WinRice/wiki/Using-a-custom-preset)
 
-[Principles](https://github.com/pratyakshm/CleanWin/wiki/Principles)
+[Principles](https://github.com/pratyakshm/WinRice/wiki/Principles)
 
-[Contributors](https://github.com/pratyakshm/CleanWin/wiki/Contributors)  
+[Contributors](https://github.com/pratyakshm/WinRice/wiki/Contributors)  
 
-[Social](https://github.com/pratyakshm/CleanWin/wiki/Social)
+[Social](https://github.com/pratyakshm/WinRice/wiki/Social)

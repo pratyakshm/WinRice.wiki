@@ -1,12 +1,12 @@
-### CleanWin lets you install your own set of apps that you use, using a text file.
+### WinRice lets you install your own set of apps that you use, using a text file.
 ⚠ Winstall depends on '[WinGet](https://github.com/microsoft/winget-cli)' dependency. 
 ### Installing WinGet
-- **Install WinGet** button in CleanWin GUI.
+- **Install WinGet** button in WinRice GUI.
 - Download and install the latest release from [GitHub Releases](https://github.com/microsoft/winget-cli/releases/latest).
 
 ### Creating the file Winstall.txt
 Create a new text file using any text editor, and add app names separated by a new line.  
-Remember, Winstall text file must be saved in the same location as CleanWin.
+Remember, Winstall text file must be saved in the same location as WinRice.
 You may use ``pwd`` to find your current location in terminal.
 &nbsp;
 
@@ -21,5 +21,5 @@ Windows Terminal
 Just like this, you can install any app you want by just writing its name in Winstall.txt
 
 ## 🗣 I would love to hear from you
-**Recommended**: Please head over to the [Issues](https://github.com/pratyakshm/CleanWin/issues) section and post your feedback.     
+**Recommended**: Please head over to the [Issues](https://github.com/pratyakshm/WinRice/issues) section and post your feedback.     
 📩 You can also mail me [here](mailto:pratyakshm@protonmail.com).

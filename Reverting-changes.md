@@ -1,13 +1,13 @@
-This document explains how to revert changes performed to your device by CleanWin.
+This document explains how to revert changes performed to your device by WinRice.
 
 ### How to use
-1. Download the latest code from main branch. ([Tap here](https://github.com/pratyakshm/CleanWin/archive/refs/heads/main.zip))
+1. Download the latest code from main branch. ([Tap here](https://github.com/pratyakshm/WinRice/archive/refs/heads/main.zip))
 2. Extract the ZIP file and locate CW-CLI.ps1.
 3. Open the file on your desired text editor of choice.
 4. Replace the default preset section with the revert preset section written below.
 5. Save the file.
 6. Open Windows Terminal (Admin), make sure you are using Windows PowerShell as your shell and NOT PowerShell (OSS).
-7. Set Location to the CleanWin folder (typically under `~/CleanWin-main`)
+7. Set Location to the WinRice folder (typically under `~/WinRice-main`)
 8. Use command ``Set-ExecutionPolicy Unrestricted -Force -Scope Process`` to force set your ExecutionPolicy for current PSSession to Unrestricted.
 9. Use ``./CW-CLI.ps1`` to execute the script.
 <details><summary>Revert preset (tap to open/close)</summary>
@@ -17,7 +17,7 @@ This document explains how to revert changes performed to your device by CleanWi
 $tasks = @(
 
 ### Maintenance Tasks ###
-	"CleanWin",
+	"WinRice",
 	"OSBuildInfo",
 	# "CreateSystemRestore",
 	"Activity",
@@ -98,7 +98,7 @@ $tasks = @(
 	#"AutoLoginPostUpdate", 		    
 	 "StayOnLockscreenPostUpdate",
 	"ChangesDone",
-	# To revert all privacy changes, use CleanWin GUI -> "Enable data collection".
+	# To revert all privacy changes, use WinRice GUI -> "Enable data collection".
 
 ### Tasks & Services ###
 	"TasksServices",
@@ -164,8 +164,8 @@ $tasks = @(
 - WinGet (a.k.a Windows Package Manager) cannot be uninstalled.
 
 ### Re-installation of uninstalled apps
-[Microsoft Store](ms-windows-store:) is the recommended place to re-install apps uninstalled by CleanWin.  
+[Microsoft Store](ms-windows-store:) is the recommended place to re-install apps uninstalled by WinRice.  
 However, there are cases where an app is not listed on Microsoft Store, for instance the Get help app.  
 At the time of writing this, there's no known way to re-install that app. Even though the app might be important for some people (justified), most people don't use it.  
-However, currently in the main branch and starting the next CleanWin release, uninstalling apps (and many more things) from CLI will be an optional task.
-I highly recommend users to use CleanWin GUI to selectively uninstall apps they don't need.
+However, currently in the main branch and starting the next WinRice release, uninstalling apps (and many more things) from CLI will be an optional task.
+I highly recommend users to use WinRice GUI to selectively uninstall apps they don't need.
