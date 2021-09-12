@@ -57,7 +57,8 @@ In this method, we will use [pbatard's Fido](https://github.com/pbatard/Fido) to
 
 6. Type `.\Fido.ps1` to launch the script.
 
-7. Next, go through the steps it shows - its a fairly simple program. Ensure that you download the latest available ISO, not an older one.
+7. Next, go through the steps it shows - its a fairly simple program.   
+ **Note:** Ensure that you download an ISO that in the [supported OS versions list](https://github.com/pratyakshm/WinRice#supported-os-versions). The supported builds are usually the latest retail and preview channel builds.
 
 8. Once the ISO is downloaded, we will go to the next step of making a bootable media.
 
