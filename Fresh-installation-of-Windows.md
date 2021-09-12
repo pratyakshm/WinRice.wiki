@@ -153,4 +153,12 @@ This is the **Winstall feature in WinRice**. You can read more about it: [winsta
 
 5. Run WinRice, which installs your apps, uninstalls unused apps, sets up privacy policies, Windows Update policies, and much more - to make your user experience better.   
 
-## 
+6. After all of this is done, restart your device - this is extremely important to make sure no pending restarts are left and all drivers are working in their normal state.
+
+## Conclusion
+
+#### This tutorial covered installation of vanilla/original Windows Pro edition on a device and setting it up **properly**.
+### Related
+**WinRice**: [GitHub](https://github.com/pratyakshm/WinRice) • [Documentation](https://github.com/pratyakshm/WinRice/tree/main/doc) • [Download](https://github.com/pratyakshm/WinRice/releases/latest/download/WinRice-v0.4.exe)  
+**Rufus**: [Microsoft Store](https://www.microsoft.com/store/productId/9PC3H3V7Q9CH) • [Website](https://rufus.ie) • [GitHub](github.com/pbatard/rufus)   
+**Microsoft Windows**: [Website](windows.com) • [Windows 10 ISOs](microsoft.com/software-download/windows10) • [Windows 11 Preview ISOs](aka.ms/WIPISO)
