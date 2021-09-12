@@ -12,4 +12,4 @@
 - Do NOT modify something that might result in reduced OS functionality.
 - Do NOT modify something that might result in reduced app functionality (first party and third party).
 - Do NOT modify something that might result in degraded OS stability or security.
-- Do NOT add deprecated registry keys that are no longer in use by [supported OS versions](https://github.com/pratyakshm/WinRice#latest-windows-version).
+- Do NOT add deprecated registry keys that are no longer in use by [supported OS versions](https://github.com/pratyakshm/WinRice#supported-os-versions).
