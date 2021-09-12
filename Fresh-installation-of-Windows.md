@@ -22,7 +22,7 @@ The best way to do this is to move the location of these folders into a partitio
 2. Open Notepad, take note of each app name seperated by a new line.  
     **Notes:**  
             -  Do NOT use any formatting, numbering or bulletting in the list. Just the plain app names, each seperated by a new line.  
-            - Curate your list by removing apps that you do not want to install on your fresh installation (this list will be used to re-install these apps after you fresh install Windows using a feature in WinRice called Winstall).   
+            - This list will later on be used  to install apps. Make sure you curate it by removing apps that you no longer use.
  
 3. Once you're done creating the list, save it into a partition other than C:. 
 
@@ -40,20 +40,22 @@ There are multiple methods to download Windows retail ISOs.
 
 ### Notes
 - The Microsoft method ([#2](https://github.com/pratyakshm/WinRice/wiki/Fresh-installation-of-Windows#method-2-get-it-from-microsoft-complicated)) downloads a tightly compressed ISO file which comes in typically at around 4 gigabytes. The Fido method ([#1](https://github.com/pratyakshm/WinRice/wiki/Fresh-installation-of-Windows#method-1-get-it-from-microsoft-using-fido-simpler)) downloads a losely compressed BUT easily modifyable ISO file typically at around 6 gigabytes.
-- The Fido method ([#1](https://github.com/pratyakshm/WinRice/wiki/Fresh-installation-of-Windows#method-1-get-it-from-microsoft-using-fido-simpler)) ALSO downloads original ISOs from Microsoft servers, its just a simpler, faster and better way - hence the Fido method is strongly recommended.
-
+- The Fido method ([#1](https://github.com/pratyakshm/WinRice/wiki/Fresh-installation-of-Windows#method-1-get-it-from-microsoft-using-fido-simpler)) ALSO downloads original ISOs from Microsoft servers, its just a simpler, faster and better way - hence the Fido method is strongly recommended.   
+```
+💡 You can use either of the two methods listed below.
+````
 ### Method 1: Get it from Microsoft using Fido (simpler)
 In this method, we will use [pbatard's Fido](https://github.com/pbatard/Fido) to skip through all of the hoops of Media creation tool and download the ISO directly from Microsoft using a simpler way.
 
 1. Get the latest GitHub release of Fido: [Tap here](https://github.com/pbatard/fido/releases/latest/download/Fido.ps1.lzma)
 
-2. Go to your Downloads folder, right click on **Fido.ps1.lzma** and extract its contents.
+2. Go to your **Downloads** folder, right click on **Fido.ps1.lzma** and extract its contents.
 
 3. Open the folder with its content, and then copy its folder path.
 
-4. Open Windows PowerShell (Admin) from the Win+X menu. Type ``cd <path>. Example: If the path I copied is **C:\Users\WinRice\Downloads\Fido.ps1**, I will input `cd C:\Users\WinRice\Downloads\Fido.ps1`    into PowerShell.
+4. Open **Windows PowerShell (Admin)** from the Win+X menu. Type `cd <path>`. Example: If the path I copied is **C:\Users\WinRice\Downloads\Fido.ps1**, I will input `cd C:\Users\WinRice\Downloads\Fido.ps1`    into PowerShell.
 
-5. Once you're in that folder, type `ls` to view its contents to ensure that the file `Fido.ps1``  exists in the directory.
+5. Once you're in that folder, type `ls` to view its contents to ensure that the file `Fido.ps1`  exists in the directory.
 
 6. Type `.\Fido.ps1` to launch the script.
 
