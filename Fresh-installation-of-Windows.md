@@ -92,6 +92,8 @@ In this method, we will use [pbatard's Fido](https://github.com/pbatard/Fido) to
 
 4. Once all configuration is checked in Rufus, click on **START** to start flashing the ISO file onto your USB drive.
 
+# Installation
+
 ## Telling Windows Setup to install Pro edition in Retail channel
 1. Open Notepad, then type the copy paste the following text onto it:
 ```
