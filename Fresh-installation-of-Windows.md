@@ -160,5 +160,5 @@ This is the **Winstall feature in WinRice**. You can read more about it: [winsta
 #### This tutorial covered installation of vanilla/original Windows Pro edition on a device and setting it up **properly**.
 ### Related
 **WinRice**: [GitHub](https://github.com/pratyakshm/WinRice) • [Documentation](https://github.com/pratyakshm/WinRice/tree/main/doc) • [Download](https://github.com/pratyakshm/WinRice/releases/latest/download/WinRice-v0.4.exe)  
-**Rufus**: [Microsoft Store](https://www.microsoft.com/store/productId/9PC3H3V7Q9CH) • [Website](https://rufus.ie) • [GitHub](github.com/pbatard/rufus)   
-**Microsoft Windows**: [Website](windows.com) • [Windows 10 ISOs](microsoft.com/software-download/windows10) • [Windows 11 Preview ISOs](aka.ms/WIPISO)
+**Rufus**: [Microsoft Store](https://www.microsoft.com/store/productId/9PC3H3V7Q9CH) • [Website](https://rufus.ie) • [GitHub](https://github.com/pbatard/rufus)   
+**Microsoft Windows**: [Website](https://windows.com) • [Windows 10 ISOs](https://microsoft.com/software-download/windows10) • [Windows 11 Preview ISOs](https://aka.ms/WIPISO)
