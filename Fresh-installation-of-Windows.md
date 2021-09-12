@@ -159,7 +159,13 @@ This is the **Winstall feature in WinRice**. You can read more about it: [winsta
 ## Conclusion
 
 #### This tutorial covered installation of vanilla/original Windows Pro edition on a device and setting it up **properly**.
-### Related
-**WinRice**: [GitHub](https://github.com/pratyakshm/WinRice) • [Documentation](https://github.com/pratyakshm/WinRice/tree/main/doc) • [Download](https://github.com/pratyakshm/WinRice/releases/latest/download/WinRice-v0.4.exe)  
-**Rufus**: [Microsoft Store](https://www.microsoft.com/store/productId/9PC3H3V7Q9CH) • [Website](https://rufus.ie) • [GitHub](https://github.com/pbatard/rufus)   
-**Microsoft Windows**: [Website](https://windows.com) • [Windows 10 ISOs](https://microsoft.com/software-download/windows10) • [Windows 11 Preview ISOs](https://aka.ms/WIPISO)
+
+# Related 
+<table>
+ <tr>
+  <td><a href="https://github.com/pratyakshm/WinRice"><img src="https://raw.githubusercontent.com/pratyakshm/WinRice/main/assets/icon.png" alt="WinRice logo" width="150"></a></p></td>
+  <td align="center"><a href= "https://www.microsoft.com/en-in/windows/windows-11"><img src="https://news.microsoft.com/wp-content/uploads/prod/sites/612/2021/06/Windows-11-Logo.png" alt="Windows 11 logo" width="250"></a></td>
+  <td><p align="right"><a href="https://github.com/pbatard/rufus"><img src="https://raw.githubusercontent.com/pbatard/rufus/master/res/icons/rufus-128.png" alt="Rufus logo" width"150"></a></p></td>
+ </tr>
+</table>
+
