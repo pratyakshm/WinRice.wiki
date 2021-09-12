@@ -131,6 +131,8 @@ Retail
 
 5. Windows installation will now begin. The installation takes around 1-3 minutes. Once its done, Windows Setup will automatically restart your PC. Once you're at the motherboard screen, disconnect your USB disk.
 
+# Setup
+
 ## Initial cold boot
 1. Once rebooted, the OOBE (out-of-box-experience) will take a minute or two to show up while the OS wakes up from initial cold boot.
 
