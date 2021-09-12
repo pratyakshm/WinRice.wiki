@@ -163,12 +163,13 @@ This is the **Winstall feature in WinRice**. You can read more about it: [winsta
 # Related 
 <table>
  <tr>
-  <td><a href="https://github.com/pratyakshm/WinRice"><img src="https://raw.githubusercontent.com/pratyakshm/WinRice/main/assets/icon.png" alt="WinRice logo" width="130"></a></p></td>
-  <td><a href="https://github.com/pbatard/rufus"><img src="https://raw.githubusercontent.com/pbatard/rufus/master/res/icons/rufus-128.png" alt="Rufus logo" width"150"></a></td>
   <td><a href="https://www.mozilla.org/en-US/firefox/new/"><img src="https://3u26hb1g25wn1xwo8g186fnd-wpengine.netdna-ssl.com/files/2019/10/Fx-Browser-icon-fullColor.svg" alt="Firefox logo" width="100"></a></td>
+  <td><a href="https://github.com/pbatard/rufus"><img src="https://raw.githubusercontent.com/pbatard/rufus/master/res/icons/rufus-128.png" alt="Rufus logo" width"150"></a></td>
+  <td><a href="https://github.com/pratyakshm/WinRice"><img src="https://raw.githubusercontent.com/pratyakshm/WinRice/main/assets/icon.png" alt="WinRice logo" width="130"></a></p></td>
   <td align="center"><a href= "https://www.microsoft.com/en-in/windows/windows-11"><img src="https://news.microsoft.com/wp-content/uploads/prod/sites/612/2021/06/Windows-11-Logo.png" alt="Windows 11 logo" width="450"></a></td>
-  <td><p align="right"><a href="https://github.com/microsoft/vscode"><img src="https://code.visualstudio.com/assets/images/code-stable.png" alt="Visual Studio Code logo" width="100"></a></p></td>
   <td><p align="right"><a href="https://github.com/microsoft/terminal"><img src="https://user-images.githubusercontent.com/48369326/115790869-4c852b00-a37c-11eb-97f1-f61972c7800c.png" alt="Windows Terminal logo" width="250"></a></p></td>
+  <td><p align="right"><a href="https://github.com/microsoft/vscode"><img src="https://code.visualstudio.com/assets/images/code-stable.png" alt="Visual Studio Code logo" width="100"></a></p></td>
+
  </tr>
 </table>
 
