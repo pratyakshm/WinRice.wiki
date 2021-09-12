@@ -39,8 +39,8 @@ The most preferred way of getting Rufus is through the [Microsoft Store](https:/
 There are multiple methods to download Windows retail ISOs.
 
 ### Notes
-- The Microsoft method ([#2](https://github.com/pratyakshm/WinRice/wiki/#method-2-get-it-from-microsoft-complicated)) downloads a tightly compressed ISO file which comes in typically at around 4 gigabytes. The Fido method ([#1](https://github.com/pratyakshm/WinRice/wiki/#method-1-get-it-from-microsoft-using-fido-simpler)) downloads a losely compressed BUT easily modifyable ISO file typically at around 6 gigabytes.
-- The Fido method ([#1](https://github.com/pratyakshm/WinRice/wiki/#method-1-get-it-from-microsoft-using-fido-simpler)) ALSO downloads original ISOs from Microsoft servers, its just a simpler, faster and better way - hence the Fido method is strongly recommended.
+- The Microsoft method ([#2](https://github.com/pratyakshm/WinRice/wiki/Fresh-installation-of-Windows#method-2-get-it-from-microsoft-complicated)) downloads a tightly compressed ISO file which comes in typically at around 4 gigabytes. The Fido method ([#1](https://github.com/pratyakshm/WinRice/wiki/Fresh-installation-of-Windows#method-1-get-it-from-microsoft-using-fido-simpler)) downloads a losely compressed BUT easily modifyable ISO file typically at around 6 gigabytes.
+- The Fido method ([#1](https://github.com/pratyakshm/WinRice/wiki/Fresh-installation-of-Windows#method-1-get-it-from-microsoft-using-fido-simpler)) ALSO downloads original ISOs from Microsoft servers, its just a simpler, faster and better way - hence the Fido method is strongly recommended.
 
 ### Method 1: Get it from Microsoft using Fido (simpler)
 In this method, we will use [pbatard's Fido](https://github.com/pbatard/Fido) to skip through all of the hoops of Media creation tool and download the ISO directly from Microsoft using a simpler way.
