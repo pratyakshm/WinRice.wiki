@@ -16,7 +16,11 @@ The best way to do this is to move the location of these folders into a partitio
 1. Open File Explorer.
 2. On the sidebar, right click on **Desktop**, go to **Properties > Location** and tap on **Move** button. Choose a location outside of C: partition, and select **Select folder** button to move all the files.
 3. Repeat this procedure for Documents, Downloads, Music, Pictures and Videos folder.
+
 ### Apps
+Use either of the following two methods:
+
+### Method 1: Manually note app names
 1. Open **Run dialog** **(Win+R)**, type ``ms-settings:appsfeatures`` and press Enter to open list of installed apps.
 
 2. Open Notepad, take note of each app name seperated by a new line.  
@@ -25,6 +29,20 @@ The best way to do this is to move the location of these folders into a partitio
             - This list will later on be used  to install apps. Make sure you curate it by removing apps that you no longer use.
  
 3. Once you're done creating the list, save it into a partition other than C:. 
+
+### Method 2: Use `winget export`
+1. Open Windows PowerShell (Admin) / Windows Terminal (Admin).
+2. Export list of installed apps by using the following command:
+```
+winget export -o <path>
+````
+For example, if I want to export the list to root directory of D:\, and name it as apps.json, I would do:
+````
+winget export -o D:\apps.json
+````
+**Note:** The file extension while using ``winget export`` must be .json. 
+ 
+3. This exported file will be used later on in conjunction with `winget import` to batch install the apps.
 
 ### Others
 1. Ensure that you remember your passwords that are currently in use, inside your browser or overall in the OS.
@@ -161,6 +179,13 @@ This is the **Winstall feature in WinRice**. You can read more about it: [winsta
 5. Run WinRice, which installs your apps, uninstalls unused apps, sets up privacy policies, Windows Update policies, and much more - to make your user experience better.   
 
 6. After all of this is done, restart your device - this is extremely important to make sure no pending restarts are left and all drivers are working in their normal state.
+
+## Change location of the Libaries
+ 1. Open File Explorer.
+ 2. On the sidebar, right click on Desktop, go to Properties > Location and tap on Move button. Choose the location you chose earlier for your individual user folders.
+ 3. Repeat this procedure for Documents, Downloads, Music, Pictures and Videos folder.
+ 4. Done!
+
 
 ## Conclusion
 
