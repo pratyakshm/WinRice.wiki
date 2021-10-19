@@ -57,49 +57,38 @@ The most preferred way of getting Rufus is through the [Microsoft Store](https:/
 There are multiple methods to download Windows retail ISOs.
 
 ### Notes
-- The Microsoft method ([#2](https://github.com/pratyakshm/WinRice/wiki/Fresh-installation-of-Windows#method-2-get-it-from-microsoft-complicated)) downloads a tightly compressed ISO file which comes in typically at around 4 gigabytes. The Fido method ([#1](https://github.com/pratyakshm/WinRice/wiki/Fresh-installation-of-Windows#method-1-get-it-from-microsoft-using-fido-simpler)) downloads a losely compressed BUT easily modifyable ISO file typically at around 6 gigabytes.
-- The Fido method ([#1](https://github.com/pratyakshm/WinRice/wiki/Fresh-installation-of-Windows#method-1-get-it-from-microsoft-using-fido-simpler)) ALSO downloads original ISOs from Microsoft servers, its just a simpler, faster and better way - hence the Fido method is strongly recommended.   
+- The Microsoft official method
+- The Fido method ALSO downloads original ISOs from Microsoft servers, but these generally aren't highly compressed.   
 ```
 💡 You can use either of the two methods listed below.
 ````
-### Method 1: Get it from Microsoft using Fido (simpler)
+
+### Method 1: Get it from Microsoft
+
+#### Windows 11
+- Visit [Download Windows 11](https://www.microsoft.com/en-us/software-download/windows11) web page.
+- Under the **Download Windows 11 Disk Image (ISO)** section, configure your download options according to your PC and download the ISO.
+
+#### Windows 10
+- Visit [Download Windows 10](https://www.microsoft.com/en-us/software-download/windows10) web page.
+- This will download Media Creation Tool which is then used to download the Windows ISO.
+- Launch the Media Creation Tool. 
+- On initial start, it will show up the Notices and license terms, go ahead - read and agree with the terms by tapping on **Accept**.
+- Next, choose the option **Create installation media (USB flash Drive, DVD or ISO) for another PC**. 
+- On the next page, it will show configuration for the ISO. Configure the settings according to your needs and proceed further.
+- On the page "Choose which media to use", choose the **ISO file** option and proceed further. 
+- Lastly, it will ask you to choose a location to save the ISO file. Choose the location and go ahead, then wait for the download to finish.
+
+
+### Method 2: Get it using Fido
 In this method, we will use [pbatard's Fido](https://github.com/pbatard/Fido) to skip through all of the hoops of Media creation tool and download the ISO directly from Microsoft using a simpler way.
 
 1. Get the latest GitHub release of Fido: [Tap here](https://github.com/pbatard/fido/releases/latest/download/Fido.ps1.lzma)
-
 2. Go to your **Downloads** folder, right click on **Fido.ps1.lzma** and extract its contents.
-
-3. Open the folder with its content, and then copy its folder path.
-
-4. Open **Windows PowerShell (Admin)** from the Win+X menu. Type `cd <path>`. Example: If the path I copied is **C:\Users\WinRice\Downloads\Fido.ps1**, I will input `cd C:\Users\WinRice\Downloads\Fido.ps1`    into PowerShell.
-
-5. Once you're in that folder, type `ls` to view its contents to ensure that the file `Fido.ps1`  exists in the directory.
-
-6. Type `.\Fido.ps1` to launch the script.
-
-7. Next, go through the steps it shows - its a fairly simple program.   
- **Note:** Ensure that you download an ISO that in the [supported OS versions list](https://github.com/pratyakshm/WinRice#supported-os-versions). The supported builds are usually the latest retail and preview channel builds.
-
-8. Once the ISO is downloaded, we will go to the next step of making a bootable media.
-
-### Method 2: Get it from Microsoft (complicated)
-1. Visit [Download Windows 10](https://www.microsoft.com/en-in/software-download/windows10).
-
-2. Under **Create Windows 10 installation media**, select **Download tool now**.
-
-3. This will download Media Creation Tool which is then used to download the Windows ISO.
-
-4. Launch the Media Creation Tool. 
-
-5. On initial start, it will show up the Notices and license terms, go ahead - read and agree with the terms by tapping on **Accept**.
-
-6. Next, choose the option **Create installation media (USB flash Drive, DVD or ISO) for another PC**. 
-
-7. On the next page, it will show configuration for the ISO. Configure the settings according to your needs and proceed further.
-
-8. On the page "Choose which media to use", choose the **ISO file** option and proceed further. 
-
-9. Lastly, it will ask you to choose a location to save the ISO file. Choose the location and go ahead, then wait for the download to finish.
+3. Open the extracted folder.
+4. Right click on `Fido.ps1` and tap on "Run with PowerShell".  
+ **Note:** Ensure that you download an ISO that in the [supported OS versions list](https://github.com/pratyakshm/WinRice#supported-os-versions).
+5. Once the ISO is downloaded, we will go to the next step of making a bootable media.
 
 
 ## Flashing USB drive with the ISO
@@ -111,6 +100,7 @@ In this method, we will use [pbatard's Fido](https://github.com/pbatard/Fido) to
     - **Note:** Unless you're running legacy hardware, your disk partition scheme shall be GPT.
 
 4. Once all configuration is checked in Rufus, click on **START** to start flashing the ISO file onto your USB drive.
+
 
 # Installation
 
