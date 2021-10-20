@@ -6,6 +6,8 @@ Symbol | Meaning
    🟡  | Runs on user choice
    🔴  | Does not run by default
 
+## Functions
+
 Function     | Default state | Task
 -------------|--------------- | ------------
 **InstallVCLibs** | 🟢 | Installs Visual C++ libraries and runtimes. These are dependencies for some apps.
