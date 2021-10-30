@@ -1,3 +1,6 @@
+## Description
+This document contains a comprehensible and detailed list of all the functions that WinRice consists of, and their jobs.
+
 
 ### Legend
 * 🟦 Runs by default  
@@ -6,7 +9,7 @@
 
 # Apps & Features
 
-Function     | Default state | Task
+Function     | State | Job
 -------------|--------------- | ------------
 **InstallVCLibs** | 🟦 | Installs Visual C++ libraries and runtimes. These are dependencies for some apps.
 **InstallWinGet** | 🟦 | Installs [Windows Package Manager (WinGet)](https://docs.microsoft.com/en-us/windows/package-manager/).
@@ -48,7 +51,7 @@ Function     | Default state | Task
 
 # Privacy & Security 
 
-Function     | Default state | Task
+Function     | State | Job
 -------------|--------------- | ------------
 **DisableActivityHistory** | 🟦 | Does not store your activity on your device.
 **EnableActivityHistory** | ⬛ | Stores your activity on your device.
@@ -90,7 +93,7 @@ Function     | Default state | Task
 &nbsp;
 
 # Tasks & Services
-Function     | Default state | Task
+Function     | State | Job
 -------------|--------------- | ------------
 **DisableStorageSense** | 🟦 | Turns on Storage Sense.
 **EnableStorageSense** | ⬛ | Turns off Storage Sense.
@@ -120,7 +123,7 @@ Function     | Default state | Task
 &nbsp;
 
 # Windows Explorer
-Function     | Default state | Task
+Function     | State | Job
 -------------|--------------- | ------------
 **EnablePrtScrToSnip** | 🟦 | Opens screen snipping when <kbd>Prt Scr</kbd> is pressed.
 **DisablePrtScrToSnip** | ⬛ | Reverts change done by ``EnablePrtScrToSnip``.
@@ -134,7 +137,7 @@ Function     | Default state | Task
 **SetExplorerQuickAccess** | ⬛ | Sets ``Quick Access`` as the default view for File Explorer, so when <kbd>![winlogo](http://i.stack.imgur.com/Rfuw7.png) + E</kbd> is pressed it launches into ``Quick Access``.
 **EnableWidgetsItem** | ⬛ | Restores the Widgets icon to Windows 11 Taskbar.
 **DisableChatItem** | 🟦 | Hides the Chat icon from Windows 11 Taskbar.
-**EnableChatItem* | ⬛ | Restores the Chat icon to Windows 11 Taskbar.
+**EnableChatItem** | ⬛ | Restores the Chat icon to Windows 11 Taskbar.
 **Hide3DObjects** | 🟦 | Hides 3D Objects folder from File Explorer sidebar. Runs only on Windows 10.
 **Restore3DObjects** | ⬛ | Restores 3D Objects folder from File Explorer sidebar. Runs only on Windows 10.
 **HideSearchBar** | 🟦 | Hides Search icon (Windows 11) / Search bar (Windows 10) from Taskbar.
@@ -147,8 +150,11 @@ Function     | Default state | Task
 **RestoreMeetNow** | ⬛ | Restores the Meet now icon to Taskbar.
 **DisableTaskbarFeed** | 🟦 | Hides News and interests from Windows 10 Taskbar.
 **EnableTaskbarFeed** | ⬛ | Restores News and interests to Windows 10 Taskbar.
-**DisableWidgetsItem** | 🟦 | Hides the Widgets icon from Windows 11 Taskbar.
-**EnableWidgetsItem** | ⬛ | Restores the Widgets icon to Windows 11 Taskbar.
-**DisableChatItem** | 🟦 | Hides the Chat icon from Windows 11 Taskbar.
-**EnableChatItem** | ⬛ | Restores the Chat icon to Windows 11 Taskbar.
 
+&nbsp;
+
+*** 
+&nbsp;
+
+## Feedback
+If you have observed an issue with docs or if there are accessibility issues, please consider [filing an issue](https://github.com/pratyakshm/WinRice/issues/new?assignees=pratyakshm&labels=Issue-Docs&template=doc_issue.yaml&title=Docs+issue%3A+).
