@@ -84,9 +84,11 @@ Function     | Default state | Task
 **DisableClipboard**  | ⬛ | Turns off Clipboard History.
 **AutoLoginPostUpdate** | 🟦 | Automatically login to last-active user account after the device is restarted after finishing a Windows Update.
 **StayOnLockscreenPostUpdate**  | ⬛ | Stay on lock screen after the device is restarted after finishing a Windows Update.
+
 &nbsp;
 ***
 &nbsp;
+
 # Tasks & Services
 Function     | Default state | Task
 -------------|--------------- | ------------
@@ -112,9 +114,11 @@ Function     | Default state | Task
 **ResetWindowsUpdate** | ⬛ | Resets all Windows Update policies.
 **EnablePowerdownAfterShutdown** | 🟦 | Fully powers down your computer on shut down where it is "Safe to unplug the power cable" which also stops a few specific laptops from automatically starting up after a shutdown. This registry edit isn't officially documented.
 **DisablePowerdownAfterShutdown** | ⬛ | Reverts the full power down change by ``EnablePowerdownAfterShutdown``.
+
 &nbsp;
 ***
 &nbsp;
+
 # Windows Explorer
 Function     | Default state | Task
 -------------|--------------- | ------------
