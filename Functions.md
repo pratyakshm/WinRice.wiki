@@ -150,5 +150,5 @@ Function     | Default state | Task
 **DisableWidgetsItem** | 🟦 | Hides the Widgets icon from Windows 11 Taskbar.
 **EnableWidgetsItem** | ⬛ | Restores the Widgets icon to Windows 11 Taskbar.
 **DisableChatItem** | 🟦 | Hides the Chat icon from Windows 11 Taskbar.
-**EnableChatItem* | ⬛ | Restores the Chat icon to Windows 11 Taskbar.
+**EnableChatItem** | ⬛ | Restores the Chat icon to Windows 11 Taskbar.
 
