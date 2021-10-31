@@ -2,7 +2,7 @@
 
 If you are a user, [`doc`](https://github.com/pratyakshm/WinRice/tree/main/doc) folder has what you need.
 
-The WinRice Wiki contains links to technical documents.
+This contains hyperlinks to technical documents.
 
 ## Technical documents
 * [Functions](https://github.com/pratyakshm/WinRice/wiki/Functions):
