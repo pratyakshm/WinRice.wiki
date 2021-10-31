@@ -1,10 +1,8 @@
-## Notice
-
 If you are a user, [`doc`](https://github.com/pratyakshm/WinRice/tree/main/doc) folder has what you need.
 
 This contains hyperlinks to technical documents.
 
-## Technical documents
+## Technical Documents
 * [Functions](https://github.com/pratyakshm/WinRice/wiki/Functions):
  This document details what each function performs.
 
