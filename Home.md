@@ -12,7 +12,7 @@ This contains hyperlinks to technical documents.
 * [Fresh installing Windows](https://github.com/pratyakshm/WinRice/wiki/Fresh-installation-of-Windows):
  Read this document if you want to learn how to fresh install Windows.
 
-* [Custom preset](https://github.com/pratyakshm/WinRice/wiki/Using-a-custom-preset):
+* [Custom preset](https://github.com/pratyakshm/WinRice/wiki/Custom-preset):
  This document goes through the procedure of running WinRice with a custom preset. Useful if you want to customize WinRice beyond its officially customizable settings.
 
 * [Social](https://github.com/pratyakshm/WinRice/wiki/Social):
