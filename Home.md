@@ -14,6 +14,3 @@ This contains hyperlinks to technical documents.
 
 * [Custom preset](https://github.com/pratyakshm/WinRice/wiki/Custom-preset):
  This document goes through the procedure of running WinRice with a custom preset. Useful if you want to customize WinRice beyond its officially customizable settings.
-
-* [Social](https://github.com/pratyakshm/WinRice/wiki/Social):
- This page has related social links.
