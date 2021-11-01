@@ -95,8 +95,8 @@ Function     | State | Job
 # Tasks & Services
 Function     | State | Job
 -------------|--------------- | ------------
-**DisableStorageSense** | 🟩 | Turns on Storage Sense.
-**EnableStorageSense** | 🟥 | Turns off Storage Sense.
+**EnableStorageSense** | 🟩 | Turns on Storage Sense.
+**DisableStorageSense** | 🟥 | Turns off Storage Sense.
 **DisableReservedStorage** | 🟩 | Turns off Reserved storage.
 **EnableReservedStorage** | 🟥 | Turns on Reserved storage.
 **DisableAutoplay** | 🟩 | Turns off AutoPlay.
