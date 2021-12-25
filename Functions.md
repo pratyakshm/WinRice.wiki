@@ -4,7 +4,7 @@ This document contains a comprehensible and detailed list of all the functions t
 
 ### Legend
 * 🟩 Runs by default  
-* 🟨 Runs on user choice  
+* 🟨 Is configured by user during runtime
 * 🟥 Does not run by default
 
 # Apps & Features
@@ -13,8 +13,6 @@ Function     | State | Job
 -------------|--------------- | ------------
 **InstallVCLibs** | 🟩 | Installs Visual C++ libraries and runtimes. These are dependencies for some apps.
 **InstallWinGet** | 🟩 | Installs [Windows Package Manager (WinGet)](https://docs.microsoft.com/en-us/windows/package-manager/).
-**EnableExperimentsWinGet** | 🟨 | Enable experimental features in WinGet.
-**DisableExperimentsWinGet** | 🟥 | Disable experimental features in WinGet.
 **MicrosoftStore** | 🟩 | Updates to the new Microsoft Store on Windows 11.
 **InstallNanaZip** | 🟩 | Installs [NanaZip](https://github.com/M2Team/NanaZip), an open-source 7-zip derivative that supports the modern context menu.
 **UninstallNanaZip** | 🟥 | Uninstalls NanaZip.
@@ -23,8 +21,6 @@ Function     | State | Job
 **InstallHEVC** | 🟩 | Installs HEVC Video Extensions that are used by some inbox apps to play HEVC content.
 **UninstallHEVC** | 🟥 | Uninstalls HEVC Video Extensions.
 **Widgets** | 🟨 | If configured by user, it removes Widgets functionality from Windows 11. If not configured, it will update Widgets to a more recent build if not already updated.
-**InstallFonts** | 🟩 | Installs [Cascadia Code](https://github.com/microsoft/cascadia-code) font, used in Windows Terminal.
-**UninstallFonts** | 🟥 | Uninstalls Cascadia Code font.
 **EnableWSL** | 🟨 | Installs [Windows Subsystem for Linux ](https://docs.microsoft.com/en-us/windows/wsl/about).
 **DisableWSL** | 🟥 | Uninstalls Windows Subsystem for Linux.
 **EnabledotNET3.5** | 🟨 | Enables dotNET 3.5 which is used by legacy programs.
@@ -40,8 +36,6 @@ Function     | State | Job
 **InstallOneDrive** | 🟥 | Installs Microsoft OneDrive desktop client.
 **UninstallFeatures** | 🟨 | Uninstalls mostly-used optional features. List includes: [tap here](https://github.com/pratyakshm/WinRice/blob/main/doc/Features.md#features-uninstalled).
 **InstallFeatures** | 🟥 | Re-installs are features uninstalled by **UninstallFeatures** function.
-**SetPhotoViewerAssociation** | 🟥 | Adds Windows Photo Viewer (classic desktop program) to the list of apps that can open photos.
-**UnsetPhotoViewerAssociation** | 🟥 | Reverts changes performed by **SetPhotoViewerAssociation**
 
 &nbsp;
 
@@ -127,7 +121,7 @@ Function     | State | Job
 -------------|--------------- | ------------
 **EnablePrtScrToSnip** | 🟩 | Opens screen snipping when <kbd>Prt Scr</kbd> is pressed.
 **DisablePrtScrToSnip** | 🟥 | Reverts change done by ``EnablePrtScrToSnip``.
-**ShowExtensions** | 🟩 | Show extensions of all files.
+**ShowExtensions** | 🟥 | Show extensions of all files.
 **HideExtensions** | 🟥 | Hides extensions of all files.
 **HideRecentFilesInQuickAccess** | 🟩 | Restricts your recent files from showing up in Quick Access.
 **ShowRecentFilesInQuickAccess** | 🟥 | Allows your recent files to show up in Quick Access.
