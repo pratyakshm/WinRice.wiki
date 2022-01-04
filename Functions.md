@@ -6,6 +6,7 @@ This document contains a comprehensible and detailed list of all the functions t
 * 🟩 Runs by default  
 * 🟨 Is configured by user during runtime
 * 🟥 Does not run by default
+* 🟪 Conditional run 
 
 # Apps & Features
 
@@ -43,7 +44,7 @@ Function     | State | Job
 
 &nbsp;
 
-# Privacy & Security 
+# Privacy
 
 Function     | State | Job
 -------------|--------------- | ------------
@@ -86,9 +87,23 @@ Function     | State | Job
 ***
 &nbsp;
 
+# Security
+Function     | State | Job
+-------------|---------------|------------
+**DisableVBS** | 🟪 | This function disables Virtualization-based security on devices that do not natively support MBEC. [Read more](https://github.com/pratyakshm/WinRice/blob/main/doc/Main-brief.md#virtualization-based-security).
+**EnableVBS** | 🟥 | Enables Virtualization-based security.
+**DisableCredentialCache** | 🟩 | Disables Windows credential caching. [Read more](https://github.com/pratyakshm/WinRice/blob/main/doc/Main-brief.md#windows-wdigest-credential-caching).
+**EnableCredentialCache** | 🟥 | Enables Windows credential caching.
+**DisableLLMNR** | 🟩 | Disables Link-Local Multicast Name Resolution. [Read more](https://www.blackhillsinfosec.com/how-to-disable-llmnr-why-you-want-to/).
+**EnableLLMNR** | 🟥 | Enables Link-Local Multicast Name Resolution.
+
+&nbsp;
+***
+&nbsp;
+
 # Tasks & Services
 Function     | State | Job
--------------|--------------- | ------------
+-------------|---------------|------------
 **EnableStorageSense** | 🟩 | Turns on Storage Sense.
 **DisableStorageSense** | 🟥 | Turns off Storage Sense.
 **DisableReservedStorage** | 🟩 | Turns off Reserved storage.
