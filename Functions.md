@@ -89,7 +89,7 @@ Function     | State | Job
 # Security
 Function     | State | Job
 -------------|---------------|------------
-**DisableVBS** | 🟪 | This function disables Virtualization-based security on devices that do not natively support MBEC. [Read more](https://github.com/pratyakshm/WinRice/blob/main/doc/Main-brief.md#virtualization-based-security).
+**DisableVBS** | 🟪 | Disables Virtualization-based security on devices that do not natively support MBEC. [Read more](https://github.com/pratyakshm/WinRice/blob/main/doc/Main-brief.md#virtualization-based-security).
 **EnableVBS** | 🟥 | Reverts ``DisablesVBS``.
 **DisableCredentialCache** | 🟩 | Disables Windows credential caching. [Read more](https://github.com/pratyakshm/WinRice/blob/main/doc/Main-brief.md#windows-wdigest-credential-caching).
 **EnableCredentialCache** | 🟥 | Reverts ``DisableCredentialCache``.
@@ -97,6 +97,8 @@ Function     | State | Job
 **EnableLLMNR** | 🟥 | Reverts ``EnableLLMNR``.
 **EnableSEHOP** | 🟪 | Enables Structured Exception Handling Overwrite Protection. [Read more](https://github.com/pratyakshm/WinRice/blob/main/doc/Main-brief.md#structured-exception-handling-overwrite-protection).
 **DisableSEHOP** | 🟥 | Reverts ``EnableSEHOP``.
+**DisableWPAD** | 🟩 | Disables Web Proxy Auto-Discovery protocol. [Read more](https://github.com/pratyakshm/WinRice/blob/main/doc/Main-brief.md#web-proxy-auto-discovery).
+**EnableWPAD** | 🟥 | Reverts ``DisableWPAD``.
 
 &nbsp;
 ***
