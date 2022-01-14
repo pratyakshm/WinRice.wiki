@@ -113,7 +113,7 @@ Professional
 Retail
 ```
    This tells Windows Setup to install Professional edition in Retail channel.   
-**TL;DR:** Retail channel is Microsoft's vanilla Windows servicing channel, and it does not ship OEM's inbox apps. If you want to include OEM's inbox apps, change the value of            [Channel] from `Retail`  to `OEM`.  
+**TL;DR:** Retail channel is Microsoft's vanilla Windows servicing channel, and it does not ship your OEM's inbox apps. If you want to install your OEM's inbox apps, change the value of [Channel] from `Retail` to `OEM`.  
 
 2. Once configured, save the file as **ei.cfg** into your USB bootable's medium's sources folder.   
 **Instance:** if my USB drive's disk letter is **E:**, I will save the file **ei.cfg** into **E:\sources** folder.  
