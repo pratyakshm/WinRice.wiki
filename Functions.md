@@ -89,7 +89,7 @@ Function     | State | Job
 # Security
 Function     | State | Job
 -------------|---------------|------------
-**DisableVBS** | 🟪 | Disables Virtualization-based security on devices that do not natively support MBEC. [Read more](https://github.com/pratyakshm/WinRice/blob/main/doc/Main-brief.md#virtualization-based-security).
+**DisableVBS** | 🟥 | Disables Virtualization-based security on devices that do not natively support MBEC. [Read more](https://github.com/pratyakshm/WinRice/blob/main/doc/Main-brief.md#virtualization-based-security).
 **EnableVBS** | 🟥 | Reverts ``DisablesVBS``.
 **DisableCredentialCache** | 🟩 | Disables Windows credential caching. [Read more](https://github.com/pratyakshm/WinRice/blob/main/doc/Main-brief.md#windows-wdigest-credential-caching).
 **EnableCredentialCache** | 🟥 | Reverts ``DisableCredentialCache``.
