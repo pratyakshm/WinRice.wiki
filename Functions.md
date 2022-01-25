@@ -12,7 +12,7 @@ This document contains a comprehensible and detailed list of all the functions t
 
 Function     | State | Job
 -------------|--------------- | ------------
-**InstallVCLibs** | 🟩 | Installs Visual C++ libraries and runtimes. These are required dependencies for some apps.
+**InstallVCLibs** | 🟥 | Installs Visual C++ libraries and runtimes. These are required dependencies for some apps.
 **UninstallVCLibs** | 🟥 | Reverts ``InstallVCLibs``.
 **InstallWinGet** | 🟩 | Installs [Windows Package Manager (WinGet)](https://docs.microsoft.com/en-us/windows/package-manager/).
 **InstallNanaZip** | 🟩 | Installs NanaZip (a modern 7-zip derivative). [Read more](https://github.com/M2Team/NanaZip).
@@ -79,8 +79,7 @@ Function     | State | Job
 **EnableTelemetry**            | 🟥 | Reverts ``DisableTelemetry``.
 **EnableClipboard** | 🟩 | Configures your device to remember your clipboard history which can be accessed using Windows + V. Clipboard data stays on device.
 **DisableClipboard**  | 🟥 | Reverts ``EnableClipboard``.
-**AutoLoginPostUpdate** | 🟩 | Automatically login to last-active user account after the device is restarted after finishing a Windows Update.
-**StayOnLockscreenPostUpdate**  | 🟥 | Reverts ``AutoLoginPostUpdate``.
+
 
 &nbsp;
 ***
@@ -89,6 +88,8 @@ Function     | State | Job
 # Security
 Function     | State | Job
 -------------|---------------|------------
+**AutoLoginPostUpdate** | 🟥 | Automatically login to last-active user account after the device is restarted after finishing a Windows Update.
+**StayOnLockscreenPostUpdate**  | 🟥 | Stay on Lock screen post a update restart
 **DisableVBS** | 🟥 | Disables Virtualization-based security on devices that do not natively support MBEC. [Read more](https://github.com/pratyakshm/WinRice/blob/main/doc/Main-brief.md#virtualization-based-security).
 **EnableVBS** | 🟥 | Reverts ``DisablesVBS``.
 **DisableCredentialCache** | 🟩 | Disables Windows credential caching. [Read more](https://github.com/pratyakshm/WinRice/blob/main/doc/Main-brief.md#windows-wdigest-credential-caching).
