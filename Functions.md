@@ -124,8 +124,10 @@ Function     | State | Job
 **DisableNumLock** | 🟥 | Reverts ``EnableNumLock``.
 **DisableServices** | 🟩 | Turns off DiagTrack and SysMain services and sets their startup type to disabled.
 **EnableServices** | 🟥 | Reverts ``DisableServices``.
-**DisableTasks** | 🟩 | Turns off [these tasks](https://github.com/pratyakshm/WinRice/blob/main/doc/Features.md#turn-off-the-following-tasks).
-**DisableTasks** | 🟥 | Reverts ``DisableTasks``.
+**DisableTasks** | 🟩 | Disables [these tasks](https://github.com/pratyakshm/WinRice/blob/main/doc/Features.md#turn-off-the-following-tasks).
+**EnableTasks** | 🟥 | Reverts ``DisableTasks``.
+**DisableAMDTasks** | 🟪 | Disables [these AMD specific tasks](https://github.com/pratyakshm/WinRice/blob/main/doc/Main-brief.md#disables-these-additional-tasks-if-your-device-is-powered-by-an-amd-processor).
+**EnableAMDTasks** | 🟥🟪 | Reverts ``DisableAMDTasks``.
 **SetupWindowsUpdate** | 🟩 | Sets up Windows Update policies. [Read more](https://github.com/pratyakshm/WinRice/blob/main/doc/Features.md#setup-windows-update).
 **ResetWindowsUpdate** | 🟥 | Resets all Windows Update policies.
 **EnablePowerdownAfterShutdown** | 🟩 | Fully powers down your computer on shut down where it is "Safe to unplug the power cable" which also stops a few specific laptops from automatically starting up after a shutdown. This registry edit isn't officially documented.
