@@ -1,4 +1,9 @@
 ## Description
+
+# ⚠️ This document is outdated.
+
+***
+
 This document contains a comprehensible and detailed list of all the functions that WinRice consists of, and their jobs.
 
 
