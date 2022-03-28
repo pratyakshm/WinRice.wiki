@@ -3,8 +3,6 @@ If you are a user, [`doc`](https://github.com/pratyakshm/WinRice/tree/main/doc) 
 This contains hyperlinks to technical documents.
 
 ## Technical Documents
-* **[Functions](https://github.com/pratyakshm/WinRice/wiki/Functions):**
- **This document details what each function performs.**
 
 * [WinRice principles](https://github.com/pratyakshm/WinRice/wiki/Principles):
  Read this document if you are going to contribute to WinRice.
