@@ -3,10 +3,7 @@ If you are a user, [`doc`](https://github.com/pratyakshm/WinRice/tree/main/doc) 
 This contains hyperlinks to technical documents.
 
 ## Technical Documents
-
-* [WinRice principles](https://github.com/pratyakshm/WinRice/wiki/Principles):
- Read this document if you are going to contribute to WinRice.
-  
+ 
 * [Fresh installing Windows](https://github.com/pratyakshm/WinRice/wiki/Fresh-installation-of-Windows):
  Read this document if you want to learn how to fresh install Windows.
 
